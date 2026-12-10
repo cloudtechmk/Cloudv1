@@ -37,3 +37,16 @@ body.lights-on .hero__glow{opacity:1}
   .hero__glow{background:radial-gradient(80% 50% at 55% 40%,rgba(221,117,51,.14),rgba(221,117,51,0) 70%)}
 }
 @media (prefers-reduced-motion:reduce){ .hero__video{display:none} }
+
+/* ===== scroll mode: lights switch on as you scroll (hero-v2.js adds body.hero-scrub) ===== */
+.hero-track{position:relative}
+body.hero-scrub .hero-track{height:calc(100vh + 150vh);height:calc(100svh + 150vh)}
+body.hero-scrub .hero{position:sticky;top:0}
+/* no video yet: scroll crossfades the stills; with video: the film owns the light */
+body.hero-scrub .hero__img--lit{opacity:var(--hero-lit,0);transition:opacity .25s linear}
+body.hero-scrub.has-video .hero__img--lit{opacity:0;transition:none}
+body.hero-scrub .hero__glow{opacity:var(--hero-p,0);transition:opacity .2s linear}
+@media (max-width:640px){
+  body.hero-scrub .hero-track{height:calc(100svh + 120vh)}
+  .hero__video{object-position:50% 40%} /* phone file is already cropped to portrait */
+}
