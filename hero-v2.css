@@ -50,3 +50,9 @@ body.hero-scrub .hero__glow{opacity:var(--hero-p,0);transition:opacity .2s linea
   body.hero-scrub .hero-track{height:calc(100svh + 120vh)}
   .hero__video{object-position:50% 40%} /* phone file is already cropped to portrait */
 }
+
+/* phones: no live blur behind the KNX badge (iPhones re-blur it every frame over the video) */
+@media (max-width:640px){
+  body.hero-scrub .badge__card{-webkit-backdrop-filter:none;backdrop-filter:none;background:linear-gradient(145deg,rgba(52,58,40,.86),rgba(30,35,22,.82) 45%,rgba(40,45,30,.84))}
+  body.hero-scrub .hero .hud,body.hero-scrub .hero__mid,body.hero-scrub .hero .giant,body.hero-scrub .hero .badge{will-change:auto}
+}

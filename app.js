@@ -81,6 +81,8 @@
       pins.forEach(function (p) {
         var r = p.sec.getBoundingClientRect();
         if (r.bottom < -50 || r.top > window.innerHeight) return;
+        /* scroll hero (hero-v2.js): the hero is already pinned with CSS, let its text scroll natively */
+        if (p.mode === 'out' && body.classList.contains('hero-scrub')) { p.els.forEach(function (el) { el.style.translate = ''; }); return; }
         var y = p.mode === 'out' ? Math.max(0, -r.top) : Math.min(0, window.innerHeight - dockH() - r.bottom);
         p.els.forEach(function (el) { el.style.translate = '0 ' + y + 'px'; });
       });
@@ -106,8 +108,14 @@
       });
       hero.addEventListener('pointerleave', function () { tilt(-0.5, -0.3); });
     } else {
-      var s0 = performance.now();
-      (function idle(now) { var t = (now - s0) / 1000; tilt(Math.sin(t * 0.6) * 0.6, Math.cos(t * 0.45) * 0.4); requestAnimationFrame(idle); })(s0);
+      /* touch screens: slow idle tilt, paused while scrolling or when the hero is off screen */
+      var s0 = performance.now(), lastScroll = 0, heroVisible = true;
+      window.addEventListener('scroll', function () { lastScroll = performance.now(); }, { passive: true });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { heroVisible = es[0].isIntersecting; }).observe(hero);
+      (function idle(now) {
+        if (heroVisible && now - lastScroll > 250) { var t = (now - s0) / 1000; tilt(Math.sin(t * 0.6) * 0.6, Math.cos(t * 0.45) * 0.4); }
+        requestAnimationFrame(idle);
+      })(s0);
     }
   }
 
