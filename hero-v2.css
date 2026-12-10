@@ -1,0 +1,39 @@
+/* ===== CloudTech hero v2: "the house wakes up" =====
+   Load AFTER style.css. Works with the existing loader classes
+   (body.is-ready → zoom settles, body.lights-on → lights come on). */
+
+/* the video sits between the night still and the shade */
+.hero__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;
+  transform:scale(1.08);transition:transform 6s var(--ease),opacity .5s ease;opacity:0}
+body.is-ready .hero__video{transform:scale(1)}
+body.has-video .hero__video{opacity:1}
+/* while the video plays it owns the lights-on moment; the lit still stays as the fallback */
+body.has-video .hero__img--lit{opacity:0;transition:none}
+body.video-done .hero__img--lit{opacity:1}
+
+/* softer left shade: the new render already falls off into olive darkness
+   (desktop only: phones keep the shade from style.css) */
+@media (min-width:641px){.hero__shade{background:
+  radial-gradient(28% 32% at 100% 0%,rgba(21,25,16,.78) 0%,rgba(21,25,16,0) 100%),
+  linear-gradient(90deg,rgba(21,25,16,.82) 0%,rgba(21,25,16,.28) 34%,rgba(21,25,16,0) 58%),
+  linear-gradient(0deg,rgba(21,25,16,.92) 0%,rgba(21,25,16,0) 40%),
+  linear-gradient(180deg,rgba(21,25,16,.55) 0%,rgba(21,25,16,0) 16%)}}
+
+/* warm bloom that breathes in as the house lights up */
+.hero__glow{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;opacity:0;
+  background:radial-gradient(60% 55% at 64% 46%,rgba(221,117,51,.16),rgba(221,117,51,0) 70%);
+  transition:opacity 3s ease}
+body.lights-on .hero__glow{opacity:1}
+
+/* HUD: live KNX scene readout synced to the video */
+.hero .hud,.hero__lead{text-shadow:0 1px 12px rgba(21,25,16,.85)}
+.hud__scene{display:block;margin-top:4px;color:var(--ember);transition:opacity .3s}
+.hud__scene b{color:inherit}
+
+@media (max-width:640px){
+  /* phones: same layout as the stills in style.css (top 68%, fading into the text) */
+  .hero__video{bottom:auto;height:68%;object-position:58% 45%;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
+  .hud__scene{display:none}
+  .hero__glow{background:radial-gradient(80% 50% at 55% 40%,rgba(221,117,51,.14),rgba(221,117,51,0) 70%)}
+}
+@media (prefers-reduced-motion:reduce){ .hero__video{display:none} }
