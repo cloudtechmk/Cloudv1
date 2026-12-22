@@ -5,7 +5,7 @@
 Contact: +389 72 227 620 (phone and WhatsApp), info@cloudtech.mk
 
 ## Pages
-- [Home](https://cloudtech.mk/): overview, certificates, events, FAQ
-- [Services](https://cloudtech.mk/services.html): smart home systems, lighting, Home Assistant and integrations, security, electrical and KNX panels, energy
-- [Projects](https://cloudtech.mk/projects.html): real installations by our own team
+- [Home](https://www.cloudtech.mk/): overview, certificates, events, FAQ
+- [Services](https://www.cloudtech.mk/services.html): smart home systems, lighting, Home Assistant and integrations, security, electrical and KNX panels, energy
+- [Projects](https://www.cloudtech.mk/projects.html): real installations by our own team
 - [Shop](https://shop.cloudtech.mk): smart switches and smart LED kits, delivery in North Macedonia, Albania and Kosovo
