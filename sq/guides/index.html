@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="sq" data-bg="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Udhëzues për shtëpinë inteligjente | CloudTech</title>
+<meta name="description" content="Udhëzues të shkurtër e praktikë nga CloudTech për KNX, Home Assistant, ndriçimin inteligjent dhe planifikimin e shtëpisë para ndërtimit ose rinovimit.">
+<meta name="theme-color" content="#1E2316">
+<meta property="og:title" content="Udhëzues për shtëpinë inteligjente">
+<meta property="og:description" content="Udhëzues të shkurtër e praktikë nga CloudTech për KNX, Home Assistant, ndriçimin inteligjent dhe planifikimin e shtëpisë para ndërtimit ose rinovimit.">
+<meta property="og:image" content="https://www.cloudtech.mk/img/projects/knx-villa/15.webp">
+<meta property="og:url" content="https://www.cloudtech.mk/sq/guides/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cloudtech.mk/sq/guides/">
+<link rel="alternate" hreflang="en" href="https://www.cloudtech.mk/guides/">
+<link rel="alternate" hreflang="mk" href="https://www.cloudtech.mk/mk/guides/">
+<link rel="alternate" hreflang="sq" href="https://www.cloudtech.mk/sq/guides/">
+<link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/guides/">
+<link rel="icon" href="../../img/logo-ember.png">
+<link rel="apple-touch-icon" href="../../img/logo-ember.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../pages.css">
+<link rel="stylesheet" href="../../guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Udhëzues", "description": "Udhëzues të shkurtër e praktikë nga CloudTech për KNX, Home Assistant, ndriçimin inteligjent dhe planifikimin e shtëpisë para ndërtimit ose rinovimit.", "inLanguage": "sq", "url": "https://www.cloudtech.mk/sq/guides/", "hasPart": [{"@type": "Article", "headline": "KNX apo Home Assistant: cili është më i mirë për shtëpinë tuaj?", "url": "https://www.cloudtech.mk/sq/guides/knx-or-home-assistant.html"}, {"@type": "Article", "headline": "Shtëpia inteligjente: çfarë të planifikoni para ndërtimit ose rinovimit", "url": "https://www.cloudtech.mk/sq/guides/plan-before-renovating.html"}, {"@type": "Article", "headline": "Si punon KNX në një vilë: një shembull nga Struga", "url": "https://www.cloudtech.mk/sq/guides/knx-in-a-villa.html"}, {"@type": "Article", "headline": "Ndriçimi inteligjent në shtëpi: udhëzues i thjeshtë", "url": "https://www.cloudtech.mk/sq/guides/smart-lighting.html"}]}</script>
+</head>
+<body class="page">
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="../../index.html"><img src="../../img/logo-ember.png" alt="" width="40" height="27"><span>CloudTech</span></a>
+    <span class="nav__mid mono">Shtëpi inteligjente + elektrikë</span>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/index.html" aria-pressed="false">EN</button><button type="button" data-lang="mk" data-href="../../mk/guides/index.html" aria-pressed="false">МК</button><button type="button" class="is-on" data-lang="sq" data-href="../../sq/guides/index.html" aria-pressed="true">SQ</button></div>
+      <a class="shop-btn" href="https://shop.cloudtech.mk">Dyqani</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Main">
+    <a href="https://shop.cloudtech.mk"><small>01</small>Dyqani</a>
+    <a href="../../services.html"><small>02</small>Shërbimet</a>
+    <a href="../../projects.html"><small>03</small>Projektet</a>
+    <a href="../../index.html#process"><small>04</small>Procesi</a>
+    <a href="../../index.html#events"><small>05</small>Ngjarjet</a>
+    <a href="../../index.html#certificates"><small>06</small>Certifikatat</a>
+    <a href="#contact"><small>07</small>Kontakt</a>
+  </nav>
+  <div class="menu__foot">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/index.html" aria-pressed="false">EN</button><button type="button" data-lang="mk" data-href="../../mk/guides/index.html" aria-pressed="false">МК</button><button type="button" class="is-on" data-lang="sq" data-href="../../sq/guides/index.html" aria-pressed="true">SQ</button></div>
+    <a href="tel:+38972227620">+389 72 227 620</a>
+    <a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="case-hero g-hero">
+  <img class="case-hero__img" src="../../img/projects/knx-villa/15.webp" srcset="../../img/projects/knx-villa/15-sm.webp 800w, ../../img/projects/knx-villa/15.webp 1800w" sizes="100vw" alt="" fetchpriority="high" decoding="async">
+  <div class="case-hero__shade"></div>
+  <div class="case-hero__copy">
+    
+    <p class="mono case-hero__tag">Udhëzues</p>
+    <h1 class="giant g-title">Mirë ta dini para se të ndërtoni.</h1>
+    <p class="g-lead">Përgjigje të thjeshta për ata që ndërtojnë, rinovojnë ose thjesht duan të dinë më shumë.</p>
+  </div>
+</section>
+<section class="pgrid-sec"><div class="wrap pgrid"><a class="ptile rv" href="knx-or-home-assistant.html"><span class="ptile__img"><img src="../../img/projects/knx-villa/06.webp" alt="Dhomë ndenjeje me oxhak dhe llambë varëse në një vilë KNX" loading="lazy" decoding="async"></span><span class="ptile__meta mono"><span>01</span><span>3 min lexim</span></span><span class="ptile__title">KNX apo Home Assistant?</span><span class="ptile__lead">Cili sistem i përshtatet një shtëpie të re, një apartamenti të përfunduar, ose të dyjave.</span><span class="ptile__go" aria-hidden="true">→</span></a><a class="ptile rv" href="plan-before-renovating.html"><span class="ptile__img"><img src="../../img/feat-plan.webp" alt="Plani i një shtëpie i parë nga lart, me dritat e ndezura" loading="lazy" decoding="async"></span><span class="ptile__meta mono"><span>02</span><span>3 min lexim</span></span><span class="ptile__title">Planifikojeni para rinovimit</span><span class="ptile__lead">Një listë e gjërave për t&#x27;u vendosur sa muret janë ende të hapura.</span><span class="ptile__go" aria-hidden="true">→</span></a><a class="ptile rv" href="knx-in-a-villa.html"><span class="ptile__img"><img src="../../img/projects/knx-villa/03.webp" alt="Vilë e bardhë dhe oborr të ndriçuar natën" loading="lazy" decoding="async"></span><span class="ptile__meta mono"><span>03</span><span>3 min lexim</span></span><span class="ptile__title">Si punon KNX në një vilë</span><span class="ptile__lead">Çfarë ndodh mes butonit dhe dritës, e treguar në vilën tonë në Strugë.</span><span class="ptile__go" aria-hidden="true">→</span></a><a class="ptile rv" href="smart-lighting.html"><span class="ptile__img"><img src="../../img/projects/knx-villa/08.webp" alt="Dhomë ndenjeje me divan këndor, llambë varëse dhe vija drite në tavan" loading="lazy" decoding="async"></span><span class="ptile__meta mono"><span>04</span><span>3 min lexim</span></span><span class="ptile__title">Ndriçimi inteligjent, thjesht</span><span class="ptile__lead">Shtresat, ngjyra, zbehja dhe skenat, dhe cilin sistem të përdorni.</span><span class="ptile__go" aria-hidden="true">→</span></a></div></section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <p class="mono rv">( Keni një projekt në mendje? )</p>
+    <h2 class="rv">Po ndërtoni apo rinovoni?<br>Flisni me ne para betonit.</h2>
+    <div class="contact__row rv">
+      <p>Konsultë falas, pa detyrim. Zakonisht përgjigjemi të njëjtën ditë.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://wa.me/38972227620?text=P%C3%ABrsh%C3%ABndetje%20CloudTech%2C%20jam%20i%20interesuar%20p%C3%ABr%20nj%C3%AB%20projekt%20sht%C3%ABpie%20inteligjente.">Na shkruani në WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="contact__phone" href="tel:+38972227620">+389 72 227 620</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>Kontakt</b><a href="tel:+38972227620">+389 72 227 620</a><a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a></div>
+    <div><b>Na vizitoni</b><a href="https://maps.app.goo.gl/JRSAVci78QzfxXD38">Na gjeni në hartë</a><a href="../../sq/guides/index.html">Udhëzues</a></div>
+    <div><b>Na ndiqni</b><a href="https://www.instagram.com/cloudtech_mk/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61572853431535">Facebook</a></div>
+    <div class="mono foot__meta"><span>© 2026 CloudTech</span><span>Partner zyrtar i KNX nr. 151377</span><span>Shtëpi inteligjente dhe elektrikë në Strugë, Ohër dhe Shkup</span><span>CloudTech është markë e Foli Elektrik</span></div>
+  </div>
+  <div class="foot__word" aria-hidden="true">CLOUDTECH</div>
+</footer>
+
+<script src="../../guides.js"></script>
+<script src="../../pages.js"></script>
+</body>
+</html>

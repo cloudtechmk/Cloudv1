@@ -1,0 +1,51 @@
+/* CloudTech guides. Builds on style.css and pages.css. */
+.g-hero{height:78vh;height:78svh;min-height:520px}
+.g-title{font-size:clamp(46px,8vw,138px);line-height:.96;max-width:12em;margin:0;overflow-wrap:break-word}
+html:not([lang=en]) .g-title{font-size:clamp(40px,6.6vw,114px);line-height:1.12}
+html:not([lang=en]) .ptile__title{line-height:1.12}
+.g-hero .case-hero__shade{background:linear-gradient(0deg,rgba(21,25,16,.96) 0%,rgba(21,25,16,.72) 45%,rgba(21,25,16,.3) 75%,rgba(21,25,16,.6) 100%)}
+.g-hero .case-hero__tag{color:#F09A5E}
+.g-lead{max-width:540px;margin:22px 0 0;font-size:clamp(17px,1.4vw,21px);color:#EFEBE0}
+.g-in{display:grid;grid-template-columns:minmax(0,220px) minmax(0,760px);gap:clamp(32px,7vw,120px);padding:clamp(56px,7vw,110px) 0 clamp(40px,5vw,80px)}
+.g-side{font-size:14px;line-height:1.55;color:var(--muted)}
+.g-side p{margin:0;padding:16px 0;border-top:1px solid var(--line)}
+.g-side a{color:var(--text);font-weight:600;margin-right:12px;text-underline-offset:3px}
+.g-body{font-size:18px;line-height:1.65}
+.g-body p{margin:0 0 20px}
+.g-body h2{font-family:var(--head);font-weight:700;font-size:clamp(28px,3vw,42px);letter-spacing:-.03em;line-height:1.12;margin:58px 0 18px}
+.g-body h3{font-family:var(--head);font-weight:700;font-size:22px;letter-spacing:-.02em;line-height:1.25;margin:30px 0 6px}
+.g-body a{text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:4px}
+.g-short{background:var(--bg-2);border-radius:22px;padding:clamp(22px,3vw,36px);margin-bottom:40px}
+.g-short .mono{color:#A64F18;margin:0 0 12px}
+.g-short p:last-child{font-family:var(--head);font-weight:600;font-size:clamp(20px,1.8vw,25px);line-height:1.35;letter-spacing:-.015em;margin:0}
+.g-body ul,.g-body ol{list-style:none;margin:0 0 26px;padding:0;border-top:1px solid var(--line);counter-reset:g}
+.g-body li{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.g-body ul li::before{content:"";flex:0 0 8px;height:8px;margin-top:11px;border-radius:50%;background:var(--ember)}
+.g-body ol li{counter-increment:g}
+.g-body ol li::before{content:counter(g,decimal-leading-zero);flex:0 0 26px;font-family:var(--mono);font-size:13px;line-height:30px;color:#A64F18}
+.g-fig{margin:36px 0}
+.g-fig img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:22px;background:var(--bg-2)}
+.g-fig figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
+.g-table{margin:0 0 28px}
+.g-table table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}
+.g-table th,.g-table td{text-align:left;vertical-align:top;padding:14px 16px 14px 0;border-bottom:1px solid var(--line)}
+.g-table thead th{font-family:var(--head);font-size:17px;border-bottom:2px solid var(--ember)}
+.g-table thead td{border-bottom:2px solid var(--ember)}
+.g-table tbody th{font-weight:600;width:27%}
+.g-faq{padding:clamp(30px,4vw,60px) 0 clamp(70px,8vw,120px)}
+.g-faq h2{font-size:clamp(36px,4.6vw,70px);margin-bottom:36px}
+.next-case b.g-next{font-size:clamp(38px,6.4vw,112px);line-height:1;padding-right:1.1em}
+html:not([lang=en]) .next-case b.g-next{line-height:1.12}
+@media (max-width:1000px){
+  .g-in{grid-template-columns:minmax(0,1fr);gap:28px}
+  .g-side{order:2}
+}
+@media (max-width:640px){
+  .g-body{font-size:17px}
+  .g-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .g-table tr,.g-table td,.g-table tbody th{display:block;width:auto}
+  .g-table tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .g-table tbody th{font-family:var(--head);font-size:19px;padding:0 0 8px;border:0}
+  .g-table tbody td{padding:4px 0;border:0}
+  .g-table td::before{content:attr(data-h);display:block;font-size:13px;color:var(--muted)}
+}

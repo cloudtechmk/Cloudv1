@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" data-bg="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KNX or Home Assistant: which one for your home? | CloudTech</title>
+<meta name="description" content="The difference between KNX and Home Assistant in plain words: when each one fits, what each one needs, and why many homes use both together.">
+<meta name="theme-color" content="#1E2316">
+<meta property="og:title" content="KNX or Home Assistant: which one for your home?">
+<meta property="og:description" content="The difference between KNX and Home Assistant in plain words: when each one fits, what each one needs, and why many homes use both together.">
+<meta property="og:image" content="https://www.cloudtech.mk/img/projects/knx-villa/06.webp">
+<meta property="og:url" content="https://www.cloudtech.mk/guides/knx-or-home-assistant.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cloudtech.mk/guides/knx-or-home-assistant.html">
+<link rel="alternate" hreflang="en" href="https://www.cloudtech.mk/guides/knx-or-home-assistant.html">
+<link rel="alternate" hreflang="mk" href="https://www.cloudtech.mk/mk/guides/knx-or-home-assistant.html">
+<link rel="alternate" hreflang="sq" href="https://www.cloudtech.mk/sq/guides/knx-or-home-assistant.html">
+<link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/guides/knx-or-home-assistant.html">
+<link rel="icon" href="../img/logo-ember.png">
+<link rel="apple-touch-icon" href="../img/logo-ember.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../pages.css">
+<link rel="stylesheet" href="../guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "KNX or Home Assistant: which one for your home?", "description": "The difference between KNX and Home Assistant in plain words: when each one fits, what each one needs, and why many homes use both together.", "inLanguage": "en", "image": "https://www.cloudtech.mk/img/projects/knx-villa/06.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://www.cloudtech.mk/guides/knx-or-home-assistant.html", "author": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}, "publisher": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I start with Home Assistant and add KNX later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, but KNX needs its own cable. If you plan to renovate one day, that is the time to add it."}}, {"@type": "Question", "name": "Does Home Assistant need the internet?", "acceptedAnswer": {"@type": "Answer", "text": "Not for devices it controls locally in your home. You need the internet for control from outside, for online data such as the weather, and for products that work only through their maker's cloud."}}, {"@type": "Question", "name": "Is KNX tied to one brand?", "acceptedAnswer": {"@type": "Answer", "text": "No. It is an open standard, and certified products from different manufacturers can share one system."}}, {"@type": "Question", "name": "Which one costs less?", "acceptedAnswer": {"@type": "Answer", "text": "For a finished apartment, wireless modules with Home Assistant are the most affordable start. A full KNX system for a new house costs more. The price depends on the home, so we give it only after we have seen the plan."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.cloudtech.mk/guides/"}, {"@type": "ListItem", "position": 3, "name": "KNX or Home Assistant?", "item": "https://www.cloudtech.mk/guides/knx-or-home-assistant.html"}]}]}</script>
+</head>
+<body class="page">
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="../index.html"><img src="../img/logo-ember.png" alt="" width="40" height="27"><span>CloudTech</span></a>
+    <span class="nav__mid mono">Smart homes + electrical</span>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="../guides/knx-or-home-assistant.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="../mk/guides/knx-or-home-assistant.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="../sq/guides/knx-or-home-assistant.html" aria-pressed="false">SQ</button></div>
+      <a class="shop-btn" href="https://shop.cloudtech.mk">Shop</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Main">
+    <a href="https://shop.cloudtech.mk"><small>01</small>Shop</a>
+    <a href="../services.html"><small>02</small>Services</a>
+    <a href="../projects.html"><small>03</small>Projects</a>
+    <a href="../index.html#process"><small>04</small>Process</a>
+    <a href="../index.html#events"><small>05</small>Events</a>
+    <a href="../index.html#certificates"><small>06</small>Certificates</a>
+    <a href="#contact"><small>07</small>Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="../guides/knx-or-home-assistant.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="../mk/guides/knx-or-home-assistant.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="../sq/guides/knx-or-home-assistant.html" aria-pressed="false">SQ</button></div>
+    <a href="tel:+38972227620">+389 72 227 620</a>
+    <a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="case-hero g-hero">
+  <img class="case-hero__img" src="../img/projects/knx-villa/06.webp" srcset="../img/projects/knx-villa/06-sm.webp 800w, ../img/projects/knx-villa/06.webp 1800w" sizes="100vw" alt="Living room with a fireplace and pendant light in a KNX villa" fetchpriority="high" decoding="async">
+  <div class="case-hero__shade"></div>
+  <div class="case-hero__copy">
+    <a class="mono case-back" href="index.html">← All guides</a>
+    <p class="mono case-hero__tag">Guides · 3 min read</p>
+    <h1 class="giant g-title">KNX or Home Assistant?</h1>
+  </div>
+</section>
+
+<article class="wrap g-in">
+  <aside class="g-side">
+    <p>Written by CloudTech<br>Official KNX Partner No. 151377</p>
+    <p>Updated <time datetime="2026-12-23">23.12.2026</time></p>
+    <p>Read in<br><a href="../mk/guides/knx-or-home-assistant.html" hreflang="mk" lang="mk">Македонски</a> <a href="../sq/guides/knx-or-home-assistant.html" hreflang="sq" lang="sq">Shqip</a></p>
+  </aside>
+  <div class="g-body">
+<div class="g-short"><p class="mono">The short answer</p><p>Walls still open? Plan KNX as the base. Finished home, no new cables? Start with small wireless modules and Home Assistant. If you want everything in one app, use both: KNX runs the house and Home Assistant connects the rest.</p></div>
+<p>Many people ask us to choose one. In most homes that is the wrong question, because the two do different jobs.</p>
+<h2>What KNX is</h2>
+<p>KNX is an open international standard for controlling a building: lights, blinds, heating and sensors. The devices usually talk to each other over a thin cable, the bus, which is laid together with the electrical installation.</p>
+<p>More than 500 manufacturers make products for KNX, and certified products from different brands work on the same line. There is no central computer that everything depends on. The wall button sends a message, and the device in the panel carries it out.</p>
+<h2>What Home Assistant is</h2>
+<p>Home Assistant is software that runs on a small computer inside your home. It brings products from different makers into one app: wireless modules, sensors, cameras, TVs, solar and also KNX.</p>
+<p>It is strong at connecting things and at automations. For example, it can turn off the heating in a room when a window stays open.</p>
+<h2>The main differences</h2>
+<div class="g-table"><table><thead><tr><td></td><th scope="col">KNX</th><th scope="col">Home Assistant with wireless modules</th></tr></thead><tbody><tr><th scope="row">Best moment</th><td data-h="KNX">New build or full renovation</td><td data-h="Home Assistant with wireless modules">Finished home or apartment</td></tr><tr><th scope="row">Cables</th><td data-h="KNX">A bus cable to keypads and sensors</td><td data-h="Home Assistant with wireless modules">Usually no new cables</td></tr><tr><th scope="row">Where it runs</th><td data-h="KNX">In the devices themselves</td><td data-h="Home Assistant with wireless modules">On a small computer at home</td></tr><tr><th scope="row">Without internet</th><td data-h="KNX">Works</td><td data-h="Home Assistant with wireless modules">Works, if the devices are controlled locally</td></tr><tr><th scope="row">Changing it later</th><td data-h="KNX">Reprogrammed in the ETS software</td><td data-h="Home Assistant with wireless modules">Changed in the app or its settings</td></tr><tr><th scope="row">Starting cost</th><td data-h="KNX">Higher</td><td data-h="Home Assistant with wireless modules">Lower, and you can go room by room</td></tr></tbody></table></div>
+<h2>When we suggest KNX</h2>
+<ul><li><span>You are building a house or villa and the walls are still open.</span></li><li><span>You want lights, blinds and heating to work the same way for decades.</span></li><li><span>You want wall buttons that do not depend on Wi-Fi.</span></li></ul>
+<h2>When we suggest Home Assistant</h2>
+<ul><li><span>The home is finished and you do not want to open the walls.</span></li><li><span>You want to start with a few rooms and add more later.</span></li><li><span>You already have smart products from several makers and want one app.</span></li></ul>
+<p>Small modules fit behind many existing switches and sockets. Some need a neutral wire in the box and some do not, so an electrician should look at the boxes before you buy anything.</p>
+<h2>Using both together</h2>
+<p>Home Assistant connects to KNX through a small device in the panel, called a KNX IP interface or router. Then KNX does the basic work, and Home Assistant adds the app, cameras, TVs and smarter automations.</p>
+<p>The good part: if the Home Assistant computer is switched off, the KNX wall button still turns on the light.</p>
+<h2>Three questions that decide it</h2>
+<ol><li><span>Are your walls open or closed?</span></li><li><span>Do you want to do the whole home at once, or room by room?</span></li><li><span>Which things must always work, even if the Wi-Fi does not?</span></li></ol>
+  </div>
+</article>
+<section class="faq g-faq"><div class="wrap"><h2>Questions and answers</h2><div class="faq__list"><details class="faq__item"><summary><span class="mono">01</span><h3>Can I start with Home Assistant and add KNX later?</h3><i aria-hidden="true"></i></summary><p>Yes, but KNX needs its own cable. If you plan to renovate one day, that is the time to add it.</p></details><details class="faq__item"><summary><span class="mono">02</span><h3>Does Home Assistant need the internet?</h3><i aria-hidden="true"></i></summary><p>Not for devices it controls locally in your home. You need the internet for control from outside, for online data such as the weather, and for products that work only through their maker's cloud.</p></details><details class="faq__item"><summary><span class="mono">03</span><h3>Is KNX tied to one brand?</h3><i aria-hidden="true"></i></summary><p>No. It is an open standard, and certified products from different manufacturers can share one system.</p></details><details class="faq__item"><summary><span class="mono">04</span><h3>Which one costs less?</h3><i aria-hidden="true"></i></summary><p>For a finished apartment, wireless modules with Home Assistant are the most affordable start. A full KNX system for a new house costs more. The price depends on the home, so we give it only after we have seen the plan.</p></details></div></div></section>
+
+<a class="next-case" href="plan-before-renovating.html">
+  <span class="wrap next-case__in">
+    <span class="mono">Next guide</span>
+    <b class="giant g-next">Plan this before you renovate</b>
+    <span class="next-case__go" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <p class="mono rv">( Have a project in mind? )</p>
+    <h2 class="rv">Building or renovating?<br>Talk to us before the concrete.</h2>
+    <div class="contact__row rv">
+      <p>Free consultation, no obligation. We usually reply the same day.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://wa.me/38972227620?text=Hello%20CloudTech%2C%20I%20am%20interested%20in%20a%20smart%20home%20project.">Message us on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="contact__phone" href="tel:+38972227620">+389 72 227 620</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>Contact</b><a href="tel:+38972227620">+389 72 227 620</a><a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a></div>
+    <div><b>Visit</b><a href="https://maps.app.goo.gl/JRSAVci78QzfxXD38">Find us on the map</a><a href="../guides/index.html">Guides</a></div>
+    <div><b>Follow</b><a href="https://www.instagram.com/cloudtech_mk/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61572853431535">Facebook</a></div>
+    <div class="mono foot__meta"><span>© 2026 CloudTech</span><span>Official KNX Partner No. 151377</span><span>Smart home &amp; electrical installer in Struga, Ohrid and Skopje</span><span>CloudTech is a brand of Foli Elektrik</span></div>
+  </div>
+  <div class="foot__word" aria-hidden="true">CLOUDTECH</div>
+</footer>
+
+<script src="../guides.js"></script>
+<script src="../pages.js"></script>
+</body>
+</html>

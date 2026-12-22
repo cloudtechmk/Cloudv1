@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" data-bg="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>How KNX works in a villa: an example from Struga | CloudTech</title>
+<meta name="description" content="What happens between the wall button and the light, what is in the panel, and how we planned a KNX villa in Struga where lights, blinds, climate and cameras work as one system.">
+<meta name="theme-color" content="#1E2316">
+<meta property="og:title" content="How KNX works in a villa: an example from Struga">
+<meta property="og:description" content="What happens between the wall button and the light, what is in the panel, and how we planned a KNX villa in Struga where lights, blinds, climate and cameras work as one system.">
+<meta property="og:image" content="https://www.cloudtech.mk/img/projects/knx-villa/03.webp">
+<meta property="og:url" content="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="en" href="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="mk" href="https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="sq" href="https://www.cloudtech.mk/sq/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<link rel="icon" href="../img/logo-ember.png">
+<link rel="apple-touch-icon" href="../img/logo-ember.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../pages.css">
+<link rel="stylesheet" href="../guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How KNX works in a villa: an example from Struga", "description": "What happens between the wall button and the light, what is in the panel, and how we planned a KNX villa in Struga where lights, blinds, climate and cameras work as one system.", "inLanguage": "en", "image": "https://www.cloudtech.mk/img/projects/knx-villa/03.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://www.cloudtech.mk/guides/knx-in-a-villa.html", "author": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}, "publisher": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}}, {"@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Does a KNX house work without the internet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The buttons, scenes and automations run inside the house. The internet is needed only for control from outside."}}, {"@type": "Question", "name": "Can I change something after a few years?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Most changes are made in the programming, without new cables, as long as the devices are already there."}}, {"@type": "Question", "name": "Is KNX only for big villas?", "acceptedAnswer": {"@type": "Answer", "text": "No. The same principle works in a smaller house or an office. What matters most is that the cables can still be laid."}}, {"@type": "Question", "name": "Is KNX secure?", "acceptedAnswer": {"@type": "Answer", "text": "KNX has its own protection, called KNX Secure, which encrypts the messages between devices that support it. The remote access and the home network also need to be set up properly."}}, {"@type": "Question", "name": "Can I see the whole project?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, the photos are on the page Smart KNX villa."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://www.cloudtech.mk/guides/"}, {"@type": "ListItem", "position": 3, "name": "How KNX works in a villa", "item": "https://www.cloudtech.mk/guides/knx-in-a-villa.html"}]}]}</script>
+</head>
+<body class="page">
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="../index.html"><img src="../img/logo-ember.png" alt="" width="40" height="27"><span>CloudTech</span></a>
+    <span class="nav__mid mono">Smart homes + electrical</span>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="../guides/knx-in-a-villa.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="../mk/guides/knx-in-a-villa.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="../sq/guides/knx-in-a-villa.html" aria-pressed="false">SQ</button></div>
+      <a class="shop-btn" href="https://shop.cloudtech.mk">Shop</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Main">
+    <a href="https://shop.cloudtech.mk"><small>01</small>Shop</a>
+    <a href="../services.html"><small>02</small>Services</a>
+    <a href="../projects.html"><small>03</small>Projects</a>
+    <a href="../index.html#process"><small>04</small>Process</a>
+    <a href="../index.html#events"><small>05</small>Events</a>
+    <a href="../index.html#certificates"><small>06</small>Certificates</a>
+    <a href="#contact"><small>07</small>Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="../guides/knx-in-a-villa.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="../mk/guides/knx-in-a-villa.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="../sq/guides/knx-in-a-villa.html" aria-pressed="false">SQ</button></div>
+    <a href="tel:+38972227620">+389 72 227 620</a>
+    <a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="case-hero g-hero">
+  <img class="case-hero__img" src="../img/projects/knx-villa/03.webp" srcset="../img/projects/knx-villa/03-sm.webp 800w, ../img/projects/knx-villa/03.webp 1800w" sizes="100vw" alt="White villa and garden lit at night" fetchpriority="high" decoding="async">
+  <div class="case-hero__shade"></div>
+  <div class="case-hero__copy">
+    <a class="mono case-back" href="index.html">← All guides</a>
+    <p class="mono case-hero__tag">Guides · 3 min read</p>
+    <h1 class="giant g-title">How KNX works in a villa</h1>
+  </div>
+</section>
+
+<article class="wrap g-in">
+  <aside class="g-side">
+    <p>Written by CloudTech<br>Official KNX Partner No. 151377</p>
+    <p>Updated <time datetime="2026-12-23">23.12.2026</time></p>
+    <p>Read in<br><a href="../mk/guides/knx-in-a-villa.html" hreflang="mk" lang="mk">Македонски</a> <a href="../sq/guides/knx-in-a-villa.html" hreflang="sq" lang="sq">Shqip</a></p>
+  </aside>
+  <div class="g-body">
+<div class="g-short"><p class="mono">The short answer</p><p>In a KNX house the wall button does not cut the power to the lamp. It sends a short message over a thin cable, and a device in the panel does the switching. That is why one button can control one lamp, a whole floor, or lights and blinds together.</p></div>
+<p>We planned this villa in Struga with its owners before the walls were closed. Every room is wired to a central KNX panel, and we programmed the scenes ourselves. Lights, blinds, thermostats and cameras belong to one system.</p>
+<p>From outside you see a lit garden and a quiet white house. This is how it works inside.</p>
+<h2>From the button to the light</h2>
+<ol><li><span>You press a button on the wall keypad.</span></li><li><span>The keypad sends a short message over the KNX bus, a thin cable that connects the devices.</span></li><li><span>An actuator in the panel receives the message.</span></li><li><span>The actuator switches or dims the light.</span></li></ol>
+<p>The button and the lamp are not wired to each other. They are linked in the programming, with a software called ETS. If your habits change, the button can get a new job without a new cable.</p>
+<figure class="g-fig rv"><img src="../img/projects/knx-villa/08.webp" srcset="../img/projects/knx-villa/08-sm.webp 800w, ../img/projects/knx-villa/08.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Living room with wall and ceiling lighting" loading="lazy" decoding="async"><figcaption>Living room with wall and ceiling lighting</figcaption></figure>
+<h2>The three parts of the system</h2>
+<ul><li><span><strong>What you touch and what measures:</strong> keypads, thermostats, and sensors for movement, light or temperature.</span></li><li><span><strong>What does the work:</strong> actuators in the panel for lights, dimming, blinds and heating valves.</span></li><li><span><strong>What connects them:</strong> the bus cable and its power supply.</span></li></ul>
+<p>There is no single computer that decides everything. Each device knows its own job. The bus power supply is the part they share, so it has to be chosen for the number of devices and placed well in the panel.</p>
+<h2>What a scene does</h2>
+<p>A scene sets many things with one press. These are typical examples for a villa:</p>
+<ul><li><span><strong>Arriving:</strong> the path and the entrance light up, and the hall comes on softly.</span></li><li><span><strong>Evening:</strong> wall lights and lamps go to a low level, and the blinds close.</span></li><li><span><strong>Film:</strong> the main lights go out, and a soft light stays at the side.</span></li><li><span><strong>Leaving:</strong> the lights go off, and the heating goes to a lower level.</span></li></ul>
+<p>In this villa the house answers to the wall keypads, to the phone app, or to one tap at the door.</p>
+<figure class="g-fig rv"><img src="../img/projects/knx-villa/10.webp" srcset="../img/projects/knx-villa/10-sm.webp 800w, ../img/projects/knx-villa/10.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Home cinema with warm light lines between wood panels" loading="lazy" decoding="async"><figcaption>Home cinema with warm light lines between wood panels</figcaption></figure>
+<h2>Why the blinds are part of it</h2>
+<p>Blinds outside the glass stop much of the sun before the heat enters the room. When they share a system with the heating and cooling, simple rules become possible: close the sunny side in summer, open it on a sunny winter day.</p>
+<figure class="g-fig rv"><img src="../img/projects/knx-villa/14.webp" srcset="../img/projects/knx-villa/14-sm.webp 800w, ../img/projects/knx-villa/14.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Upper floor windows with blinds at dusk" loading="lazy" decoding="async"><figcaption>Upper floor windows with blinds at dusk</figcaption></figure>
+<h2>What it needs from the building</h2>
+<ul><li><span>A bus cable to every place with a keypad, thermostat or sensor.</span></li><li><span>Separate cables from the panel to the groups of lights, and to each blind motor.</span></li><li><span>A bigger panel than in a classic house, with free space for later.</span></li><li><span>Labels and documentation, so another person can understand the system in ten years.</span></li></ul>
+<p>This is why we want to see the drawings early. Our checklist is in <a href="plan-before-renovating.html">Plan this before you renovate</a>.</p>
+  </div>
+</article>
+<section class="faq g-faq"><div class="wrap"><h2>Questions and answers</h2><div class="faq__list"><details class="faq__item"><summary><span class="mono">01</span><h3>Does a KNX house work without the internet?</h3><i aria-hidden="true"></i></summary><p>Yes. The buttons, scenes and automations run inside the house. The internet is needed only for control from outside.</p></details><details class="faq__item"><summary><span class="mono">02</span><h3>Can I change something after a few years?</h3><i aria-hidden="true"></i></summary><p>Yes. Most changes are made in the programming, without new cables, as long as the devices are already there.</p></details><details class="faq__item"><summary><span class="mono">03</span><h3>Is KNX only for big villas?</h3><i aria-hidden="true"></i></summary><p>No. The same principle works in a smaller house or an office. What matters most is that the cables can still be laid.</p></details><details class="faq__item"><summary><span class="mono">04</span><h3>Is KNX secure?</h3><i aria-hidden="true"></i></summary><p>KNX has its own protection, called KNX Secure, which encrypts the messages between devices that support it. The remote access and the home network also need to be set up properly.</p></details><details class="faq__item"><summary><span class="mono">05</span><h3>Can I see the whole project?</h3><i aria-hidden="true"></i></summary><p>Yes, the photos are on the page <a href="../project-knx-villa.html">Smart KNX villa</a>.</p></details></div></div></section>
+
+<a class="next-case" href="smart-lighting.html">
+  <span class="wrap next-case__in">
+    <span class="mono">Next guide</span>
+    <b class="giant g-next">Smart lighting, made simple</b>
+    <span class="next-case__go" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <p class="mono rv">( Have a project in mind? )</p>
+    <h2 class="rv">Building or renovating?<br>Talk to us before the concrete.</h2>
+    <div class="contact__row rv">
+      <p>Free consultation, no obligation. We usually reply the same day.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://wa.me/38972227620?text=Hello%20CloudTech%2C%20I%20am%20interested%20in%20a%20smart%20home%20project.">Message us on WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="contact__phone" href="tel:+38972227620">+389 72 227 620</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>Contact</b><a href="tel:+38972227620">+389 72 227 620</a><a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a></div>
+    <div><b>Visit</b><a href="https://maps.app.goo.gl/JRSAVci78QzfxXD38">Find us on the map</a><a href="../guides/index.html">Guides</a></div>
+    <div><b>Follow</b><a href="https://www.instagram.com/cloudtech_mk/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61572853431535">Facebook</a></div>
+    <div class="mono foot__meta"><span>© 2026 CloudTech</span><span>Official KNX Partner No. 151377</span><span>Smart home &amp; electrical installer in Struga, Ohrid and Skopje</span><span>CloudTech is a brand of Foli Elektrik</span></div>
+  </div>
+  <div class="foot__word" aria-hidden="true">CLOUDTECH</div>
+</footer>
+
+<script src="../guides.js"></script>
+<script src="../pages.js"></script>
+</body>
+</html>

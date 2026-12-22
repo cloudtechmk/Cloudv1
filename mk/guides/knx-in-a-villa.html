@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="mk" data-bg="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Како работи KNX во вила: пример од Струга | CloudTech</title>
+<meta name="description" content="Што се случува меѓу копчето на ѕидот и светлото, што има во таблата и како испланиравме KNX вила во Струга каде светлата, ролетните, климата и камерите се еден систем.">
+<meta name="theme-color" content="#1E2316">
+<meta property="og:title" content="Како работи KNX во вила: пример од Струга">
+<meta property="og:description" content="Што се случува меѓу копчето на ѕидот и светлото, што има во таблата и како испланиравме KNX вила во Струга каде светлата, ролетните, климата и камерите се еден систем.">
+<meta property="og:image" content="https://www.cloudtech.mk/img/projects/knx-villa/03.webp">
+<meta property="og:url" content="https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="en" href="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="mk" href="https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="sq" href="https://www.cloudtech.mk/sq/guides/knx-in-a-villa.html">
+<link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/guides/knx-in-a-villa.html">
+<link rel="icon" href="../../img/logo-ember.png">
+<link rel="apple-touch-icon" href="../../img/logo-ember.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../pages.css">
+<link rel="stylesheet" href="../../guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Како работи KNX во вила: пример од Струга", "description": "Што се случува меѓу копчето на ѕидот и светлото, што има во таблата и како испланиравме KNX вила во Струга каде светлата, ролетните, климата и камерите се еден систем.", "inLanguage": "mk", "image": "https://www.cloudtech.mk/img/projects/knx-villa/03.webp", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html", "author": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}, "publisher": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}}, {"@type": "FAQPage", "inLanguage": "mk", "mainEntity": [{"@type": "Question", "name": "Дали KNX куќа работи без интернет?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Копчињата, сцените и автоматизациите работат во самата куќа. Интернет е потребен само за управување однадвор."}}, {"@type": "Question", "name": "Може ли нешто да сменам по неколку години?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Повеќето промени се прават во програмирањето, без нови кабли, ако уредите веќе се таму."}}, {"@type": "Question", "name": "Дали KNX е само за големи вили?", "acceptedAnswer": {"@type": "Answer", "text": "Не. Истиот принцип работи и во помала куќа или канцеларија. Најважно е каблите сè уште да може да се постават."}}, {"@type": "Question", "name": "Дали KNX е безбеден?", "acceptedAnswer": {"@type": "Answer", "text": "KNX има своја заштита, наречена KNX Secure, која ги шифрира пораките меѓу уредите што ја поддржуваат. Правилно треба да се постават и далечинскиот пристап и домашната мрежа."}}, {"@type": "Question", "name": "Може ли да го видам целиот проект?", "acceptedAnswer": {"@type": "Answer", "text": "Да, фотографиите се на страницата Паметна KNX вила."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Водичи", "item": "https://www.cloudtech.mk/mk/guides/"}, {"@type": "ListItem", "position": 3, "name": "Како работи KNX во вила", "item": "https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html"}]}]}</script>
+</head>
+<body class="page">
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="../../index.html"><img src="../../img/logo-ember.png" alt="" width="40" height="27"><span>CloudTech</span></a>
+    <span class="nav__mid mono">Паметни домови + електрика</span>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/knx-in-a-villa.html" aria-pressed="false">EN</button><button type="button" class="is-on" data-lang="mk" data-href="../../mk/guides/knx-in-a-villa.html" aria-pressed="true">МК</button><button type="button" data-lang="sq" data-href="../../sq/guides/knx-in-a-villa.html" aria-pressed="false">SQ</button></div>
+      <a class="shop-btn" href="https://shop.cloudtech.mk">Продавница</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Мени</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Main">
+    <a href="https://shop.cloudtech.mk"><small>01</small>Продавница</a>
+    <a href="../../services.html"><small>02</small>Услуги</a>
+    <a href="../../projects.html"><small>03</small>Проекти</a>
+    <a href="../../index.html#process"><small>04</small>Процес</a>
+    <a href="../../index.html#events"><small>05</small>Настани</a>
+    <a href="../../index.html#certificates"><small>06</small>Сертификати</a>
+    <a href="#contact"><small>07</small>Контакт</a>
+  </nav>
+  <div class="menu__foot">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/knx-in-a-villa.html" aria-pressed="false">EN</button><button type="button" class="is-on" data-lang="mk" data-href="../../mk/guides/knx-in-a-villa.html" aria-pressed="true">МК</button><button type="button" data-lang="sq" data-href="../../sq/guides/knx-in-a-villa.html" aria-pressed="false">SQ</button></div>
+    <a href="tel:+38972227620">+389 72 227 620</a>
+    <a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="case-hero g-hero">
+  <img class="case-hero__img" src="../../img/projects/knx-villa/03.webp" srcset="../../img/projects/knx-villa/03-sm.webp 800w, ../../img/projects/knx-villa/03.webp 1800w" sizes="100vw" alt="Бела вила и двор осветлени навечер" fetchpriority="high" decoding="async">
+  <div class="case-hero__shade"></div>
+  <div class="case-hero__copy">
+    <a class="mono case-back" href="index.html">← Сите водичи</a>
+    <p class="mono case-hero__tag">Водичи · 3 мин. читање</p>
+    <h1 class="giant g-title">Како работи KNX во вила</h1>
+  </div>
+</section>
+
+<article class="wrap g-in">
+  <aside class="g-side">
+    <p>Напишано од CloudTech<br>Официјален KNX партнер бр. 151377</p>
+    <p>Ажурирано <time datetime="2026-12-23">23.12.2026</time></p>
+    <p>Читајте на<br><a href="../../guides/knx-in-a-villa.html" hreflang="en" lang="en">English</a> <a href="../../sq/guides/knx-in-a-villa.html" hreflang="sq" lang="sq">Shqip</a></p>
+  </aside>
+  <div class="g-body">
+<div class="g-short"><p class="mono">Краток одговор</p><p>Во KNX куќа копчето на ѕидот не ја прекинува струјата до светилката. Тоа праќа кратка порака преку тенок кабел, а вклучувањето го врши уред во таблата. Затоа едно копче може да управува со една светилка, со цел кат или со светла и ролетни заедно.</p></div>
+<p>Оваа вила во Струга ја испланиравме со сопствениците пред да се затворат ѕидовите. Секоја соба е поврзана со централна KNX табла, а сцените ги програмиравме сами. Светлата, ролетните, термостатите и камерите се дел од еден систем.</p>
+<p>Однадвор гледате осветлен двор и мирна бела куќа. Еве како работи одвнатре.</p>
+<h2>Од копчето до светлото</h2>
+<ol><li><span>Притискате копче на тастатурата на ѕидот.</span></li><li><span>Тастатурата праќа кратка порака преку KNX магистралата, тенок кабел што ги поврзува уредите.</span></li><li><span>Актуатор во таблата ја прима пораката.</span></li><li><span>Актуаторот го пали, гаси или затемнува светлото.</span></li></ol>
+<p>Копчето и светилката не се директно поврзани со кабел. Поврзани се во програмирањето, со софтвер наречен ETS. Ако навиките ви се сменат, копчето може да добие нова задача без нов кабел.</p>
+<figure class="g-fig rv"><img src="../../img/projects/knx-villa/08.webp" srcset="../../img/projects/knx-villa/08-sm.webp 800w, ../../img/projects/knx-villa/08.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Дневна соба со светла на ѕидовите и таванот" loading="lazy" decoding="async"><figcaption>Дневна соба со светла на ѕидовите и таванот</figcaption></figure>
+<h2>Трите дела на системот</h2>
+<ul><li><span><strong>Она што го допирате и што мери:</strong> тастатури, термостати и сензори за движење, светлина или температура.</span></li><li><span><strong>Она што ја врши работата:</strong> актуатори во таблата за светла, затемнување, ролетни и вентили за греење.</span></li><li><span><strong>Она што ги поврзува:</strong> кабелот на магистралата и неговото напојување.</span></li></ul>
+<p>Нема еден компјутер што одлучува за сè. Секој уред си ја знае својата работа. Напојувањето на магистралата им е заедничко, затоа треба да се избере според бројот на уреди и добро да се смести во таблата.</p>
+<h2>Што прави една сцена</h2>
+<p>Сцената поставува многу работи со еден притисок. Ова се вообичаени примери за вила:</p>
+<ul><li><span><strong>Доаѓање:</strong> се осветлуваат патеката и влезот, а ходникот се пали со меко светло.</span></li><li><span><strong>Вечер:</strong> ѕидните светла и светилките се намалуваат, а ролетните се затвораат.</span></li><li><span><strong>Филм:</strong> главните светла се гасат, а странично останува меко светло.</span></li><li><span><strong>Заминување:</strong> светлата се гасат, а греењето се намалува.</span></li></ul>
+<p>Во оваа вила куќата се управува од тастатурите на ѕид, од апликацијата на телефон или со еден допир кај вратата.</p>
+<figure class="g-fig rv"><img src="../../img/projects/knx-villa/10.webp" srcset="../../img/projects/knx-villa/10-sm.webp 800w, ../../img/projects/knx-villa/10.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Домашно кино со топли светлосни линии меѓу дрвени панели" loading="lazy" decoding="async"><figcaption>Домашно кино со топли светлосни линии меѓу дрвени панели</figcaption></figure>
+<h2>Зошто ролетните се дел од системот</h2>
+<p>Ролетните од надворешната страна на стаклото запираат голем дел од сонцето пред топлината да влезе во собата. Кога се во ист систем со греењето и ладењето, можни се едноставни правила: лете затвори ја сончевата страна, а во сончев зимски ден отвори ја.</p>
+<figure class="g-fig rv"><img src="../../img/projects/knx-villa/14.webp" srcset="../../img/projects/knx-villa/14-sm.webp 800w, ../../img/projects/knx-villa/14.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Прозорци на горниот кат со ролетни на самрак" loading="lazy" decoding="async"><figcaption>Прозорци на горниот кат со ролетни на самрак</figcaption></figure>
+<h2>Што му треба од објектот</h2>
+<ul><li><span>Кабел за магистралата до секое место со тастатура, термостат или сензор.</span></li><li><span>Одделни кабли од таблата до групите светла и до секој мотор за ролетна.</span></li><li><span>Поголема табла отколку во класична куќа, со слободно место за подоцна.</span></li><li><span>Ознаки и документација, за друг човек да може да го разбере системот по десет години.</span></li></ul>
+<p>Затоа сакаме рано да ги видиме цртежите. Нашиот список е во <a href="plan-before-renovating.html">Планирајте го ова пред реновирање</a>.</p>
+  </div>
+</article>
+<section class="faq g-faq"><div class="wrap"><h2>Прашања и одговори</h2><div class="faq__list"><details class="faq__item"><summary><span class="mono">01</span><h3>Дали KNX куќа работи без интернет?</h3><i aria-hidden="true"></i></summary><p>Да. Копчињата, сцените и автоматизациите работат во самата куќа. Интернет е потребен само за управување однадвор.</p></details><details class="faq__item"><summary><span class="mono">02</span><h3>Може ли нешто да сменам по неколку години?</h3><i aria-hidden="true"></i></summary><p>Да. Повеќето промени се прават во програмирањето, без нови кабли, ако уредите веќе се таму.</p></details><details class="faq__item"><summary><span class="mono">03</span><h3>Дали KNX е само за големи вили?</h3><i aria-hidden="true"></i></summary><p>Не. Истиот принцип работи и во помала куќа или канцеларија. Најважно е каблите сè уште да може да се постават.</p></details><details class="faq__item"><summary><span class="mono">04</span><h3>Дали KNX е безбеден?</h3><i aria-hidden="true"></i></summary><p>KNX има своја заштита, наречена KNX Secure, која ги шифрира пораките меѓу уредите што ја поддржуваат. Правилно треба да се постават и далечинскиот пристап и домашната мрежа.</p></details><details class="faq__item"><summary><span class="mono">05</span><h3>Може ли да го видам целиот проект?</h3><i aria-hidden="true"></i></summary><p>Да, фотографиите се на страницата <a href="../../project-knx-villa.html">Паметна KNX вила</a>.</p></details></div></div></section>
+
+<a class="next-case" href="smart-lighting.html">
+  <span class="wrap next-case__in">
+    <span class="mono">Следен водич</span>
+    <b class="giant g-next">Паметно осветлување, едноставно</b>
+    <span class="next-case__go" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <p class="mono rv">( Имате проект на ум? )</p>
+    <h2 class="rv">Градите или реновирате?<br>Разговарајте со нас пред бетонирањето.</h2>
+    <div class="contact__row rv">
+      <p>Бесплатна консултација, без обврска. Обично одговараме истиот ден.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://wa.me/38972227620?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D0%BE%20CloudTech%2C%20%D0%BC%D0%B5%20%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%B8%D1%80%D0%B0%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%B7%D0%B0%20%D0%BF%D0%B0%D0%BC%D0%B5%D1%82%D0%B5%D0%BD%20%D0%B4%D0%BE%D0%BC.">Пишете ни на WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="contact__phone" href="tel:+38972227620">+389 72 227 620</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>Контакт</b><a href="tel:+38972227620">+389 72 227 620</a><a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a></div>
+    <div><b>Посетете нè</b><a href="https://maps.app.goo.gl/JRSAVci78QzfxXD38">Најдете нè на мапа</a><a href="../../mk/guides/index.html">Водичи</a></div>
+    <div><b>Следете нè</b><a href="https://www.instagram.com/cloudtech_mk/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61572853431535">Facebook</a></div>
+    <div class="mono foot__meta"><span>© 2026 CloudTech</span><span>Официјален KNX партнер бр. 151377</span><span>Паметни домови и електрика во Струга, Охрид и Скопје</span><span>CloudTech е бренд на Foli Elektrik</span></div>
+  </div>
+  <div class="foot__word" aria-hidden="true">CLOUDTECH</div>
+</footer>
+
+<script src="../../guides.js"></script>
+<script src="../../pages.js"></script>
+</body>
+</html>

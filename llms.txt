@@ -9,3 +9,9 @@ Contact: +389 72 227 620 (phone and WhatsApp), info@cloudtech.mk
 - [Services](https://www.cloudtech.mk/services.html): smart home systems, lighting, Home Assistant and integrations, security, electrical and KNX panels, energy
 - [Projects](https://www.cloudtech.mk/projects.html): real installations by our own team
 - [Shop](https://shop.cloudtech.mk): smart switches and smart LED kits, delivery in North Macedonia, Albania and Kosovo
+
+## Guides (also in Macedonian under /mk/guides/ and Albanian under /sq/guides/)
+- [KNX or Home Assistant: which one for your home?](https://www.cloudtech.mk/guides/knx-or-home-assistant.html): Which system fits a new house, a finished apartment, or both.
+- [Smart home: what to plan before you build or renovate](https://www.cloudtech.mk/guides/plan-before-renovating.html): A checklist of what to decide while the walls are still open.
+- [How KNX works in a villa: an example from Struga](https://www.cloudtech.mk/guides/knx-in-a-villa.html): What happens between the button and the light, shown on our villa in Struga.
+- [Smart lighting at home: a simple guide](https://www.cloudtech.mk/guides/smart-lighting.html): Layers, colour, dimming and scenes, and which system to use.

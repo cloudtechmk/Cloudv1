@@ -153,6 +153,8 @@
   /* Missing translations, Dec 2026 */
   Object.assign(D.mk,{"Struga · Nov 2026": "Струга · ноем. 2026", "ETI protection seminar": "ETI семинар за заштита", "ETI Solid GSX boards": "ETI Solid GSX табли", "Smart homes + electrical": "Паметни домови + електрика", "05 projects )": "05 проекти )", "Smart KNX villa ↗": "Паметна KNX вила ↗", "Outdoor LED lighting ↗": "Надворешно LED осветлување ↗", "Magna power meters ↗": "Magna мерачи на струја ↗", "Facade lighting": "Осветлување на фасада", "Scenes": "Сцени", "Energy meters": "Мерачи на енергија", "Distribution panel": "Разводна табла"});
   Object.assign(D.sq,{"Struga · Nov 2026": "Strugë · nëntor 2026", "ETI protection seminar": "Seminar i ETI për mbrojtjen", "ETI Solid GSX boards": "Panele ETI Solid GSX", "Smart homes + electrical": "Shtëpi inteligjente + elektrikë", "05 projects )": "05 projekte )", "Smart KNX villa ↗": "Vilë e mençur KNX ↗", "Outdoor LED lighting ↗": "Ndriçim LED i jashtëm ↗", "Magna power meters ↗": "Matësit e energjisë Magna ↗", "Facade lighting": "Ndriçim fasade", "Scenes": "Skena", "Energy meters": "Matës energjie", "Distribution panel": "Panel shpërndarjeje"});
+  /* Guides link in the footer */
+  D.mk["Guides"] = "Водичи"; D.sq["Guides"] = "Udhëzues";
   var lang = 'en', orig = new WeakMap(), origHtml = new WeakMap();
   function tr(s) { return (lang !== 'en' && D[lang][s]) || s; }
   function walk(root) {
@@ -173,6 +175,7 @@
       el.innerHTML = lang === 'en' ? origHtml.get(el) : (HTML[lang][el.dataset.i18nHtml] || origHtml.get(el));
     });
     walk(document.body);
+    document.querySelectorAll('[data-guides]').forEach(function (a) { a.setAttribute('href', (lang === 'en' ? '' : lang + '/') + 'guides/index.html'); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('is-on', b.dataset.lang === lang); b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'); });
     try { localStorage.setItem('ct-lang', lang); } catch (e) {}
     document.dispatchEvent(new CustomEvent('ct-lang', { detail: lang }));
