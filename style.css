@@ -376,3 +376,8 @@ html[data-bg=white] .card--olive,html[data-bg=blue] .card--olive{border-color:tr
   .reviews__links{width:100%}
   .reviews__links .btn{width:100%;justify-content:center}
 }
+/* language links in the footer */
+.foot__langs a{display:inline;color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* room for the Albanian Ç and Ë in the big titles */
+html[lang="sq"] .giant__line{padding:.14em 0 .24em;margin:-.14em 0 -.24em}
+html[lang="sq"] .phead__title .giant__line:last-child{margin-bottom:-.06em}

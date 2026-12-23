@@ -5,6 +5,7 @@
 Contact: +389 72 227 620 (phone and WhatsApp), info@cloudtech.mk
 
 ## Pages
+- [Macedonian](https://www.cloudtech.mk/mk/) and [Albanian](https://www.cloudtech.mk/sq/) versions of every page below
 - [Home](https://www.cloudtech.mk/): overview, certificates, events, FAQ
 - [Services](https://www.cloudtech.mk/services.html): smart home systems, lighting, Home Assistant and integrations, security, electrical and KNX panels, energy
 - [Projects](https://www.cloudtech.mk/projects.html): real installations by our own team
@@ -15,3 +16,7 @@ Contact: +389 72 227 620 (phone and WhatsApp), info@cloudtech.mk
 - [Smart home: what to plan before you build or renovate](https://www.cloudtech.mk/guides/plan-before-renovating.html): A checklist of what to decide while the walls are still open.
 - [How KNX works in a villa: an example from Struga](https://www.cloudtech.mk/guides/knx-in-a-villa.html): What happens between the button and the light, shown on our villa in Struga.
 - [Smart lighting at home: a simple guide](https://www.cloudtech.mk/guides/smart-lighting.html): Layers, colour, dimming and scenes, and which system to use.
+- [How much does a smart home cost?](https://www.cloudtech.mk/guides/smart-home-cost.html): What decides the price, where to save, and what a good offer shows.
+- [Smart apartment without breaking walls](https://www.cloudtech.mk/guides/smart-apartment.html): Lights, blinds, heating and the water heater in a finished home.
+- [New electrical installation: what to check](https://www.cloudtech.mk/guides/new-electrical-installation.html): Circuits, sockets, the panel and what to ask your electrician.
+- [Smart holiday home: heat and control from afar](https://www.cloudtech.mk/guides/holiday-home.html): Heating, water and power in a house you visit a few times a year.
