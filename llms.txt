@@ -3,6 +3,8 @@
 > CloudTech is a smart home and electrical installation company based in Struga and Skopje, North Macedonia. Official KNX Partner No. 151377 (KNX Association, Brussels), KNX Secure certified, factory trained at Vimar in Italy. We design, install and program KNX, Home Assistant, Shelly and openHAB smart homes, and do complete electrical installations for homes, offices and industrial halls. We work across North Macedonia (Struga, Ohrid, Skopje) and take projects in Albania and Kosovo. Languages: Macedonian, Albanian, English.
 
 Contact: +389 72 227 620 (phone and WhatsApp), info@cloudtech.mk
+Address: Partizanska, 6330 Struga, North Macedonia
+Open: Monday to Friday 8:30 to 17:00, Saturday 8:00 to 13:00
 
 ## Pages
 - [Macedonian](https://www.cloudtech.mk/mk/) and [Albanian](https://www.cloudtech.mk/sq/) versions of every page below
