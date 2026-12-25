@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="sq" data-bg="white">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ngrohja dhe kondicioneri nga telefoni: si të filloni | CloudTech</title>
+<meta name="description" content="Si t&#x27;i drejtoni radiatorët, ngrohjen në dysheme, pompën e nxehtësisë ose kondicionerin nga telefoni, çfarë ndryshon një gradë, dhe pse pompa do qetësi.">
+<meta name="theme-color" content="#1E2316">
+<meta property="og:title" content="Ngrohja dhe kondicioneri nga telefoni: si të filloni">
+<meta property="og:description" content="Si t&#x27;i drejtoni radiatorët, ngrohjen në dysheme, pompën e nxehtësisë ose kondicionerin nga telefoni, çfarë ndryshon një gradë, dhe pse pompa do qetësi.">
+<meta property="og:image" content="https://www.cloudtech.mk/img/projects/knx-villa/09.webp">
+<meta property="og:url" content="https://www.cloudtech.mk/sq/guides/smart-heating.html">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.cloudtech.mk/sq/guides/smart-heating.html">
+<link rel="alternate" hreflang="en" href="https://www.cloudtech.mk/guides/smart-heating.html">
+<link rel="alternate" hreflang="mk" href="https://www.cloudtech.mk/mk/guides/smart-heating.html">
+<link rel="alternate" hreflang="sq" href="https://www.cloudtech.mk/sq/guides/smart-heating.html">
+<link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/guides/smart-heating.html">
+<link rel="icon" href="../../img/logo-ember.png">
+<link rel="apple-touch-icon" href="../../img/logo-ember.png">
+<link rel="preload" as="font" type="font/woff2" href="../../fonts/inter-tight-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../../fonts.css">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../pages.css">
+<link rel="stylesheet" href="../../guides.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Ngrohja dhe kondicioneri nga telefoni: si të filloni", "description": "Si t'i drejtoni radiatorët, ngrohjen në dysheme, pompën e nxehtësisë ose kondicionerin nga telefoni, çfarë ndryshon një gradë, dhe pse pompa do qetësi.", "inLanguage": "sq", "image": "https://www.cloudtech.mk/img/projects/knx-villa/09.webp", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://www.cloudtech.mk/sq/guides/smart-heating.html", "author": {"@type": "Organization", "@id": "https://www.cloudtech.mk/#business", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}, "publisher": {"@type": "Organization", "@id": "https://www.cloudtech.mk/#business", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "logo": {"@type": "ImageObject", "url": "https://www.cloudtech.mk/img/logo-ember.png"}}}, {"@type": "FAQPage", "inLanguage": "sq", "mainEntity": [{"@type": "Question", "name": "A mund ta mbaj kaldajën e vjetër?", "acceptedAnswer": {"@type": "Answer", "text": "Shpesh po. Shumë kaldaja kanë një kontakt për termostat dhome, dhe kjo mjafton për t'i ndezur dhe fikur. Së pari e shohim modelin."}}, {"@type": "Question", "name": "A do të punojë pa internet?", "acceptedAnswer": {"@type": "Answer", "text": "Oraret po, kur sistemi punon brenda shtëpisë suaj. Ndalet vetëm drejtimi nga jashtë."}}, {"@type": "Question", "name": "A më duhet termostat në çdo dhomë?", "acceptedAnswer": {"@type": "Answer", "text": "Jo. Filloni me dhomat që i përdorni në orë të ndryshme: dhomën e ndenjes, dhomën e gjumit dhe banjon."}}, {"@type": "Question", "name": "Po një stufë me dru?", "acceptedAnswer": {"@type": "Answer", "text": "Një stufë me dru nuk mund të ndizet nga telefoni. Por pjesa tjetër e ngrohjes mund ta shohë që dhoma është tashmë e ngrohtë dhe të mbetet e fikur."}}, {"@type": "Question", "name": "A mund t'i drejtojë një aplikacion edhe ngrohjen, edhe kondicionerin?", "acceptedAnswer": {"@type": "Answer", "text": "Po. Me Home Assistant ose KNX të dyja janë në të njëjtin ekran, prandaj nuk punojnë kurrë kundër njëra-tjetrës."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/sq/"}, {"@type": "ListItem", "position": 2, "name": "Udhëzues", "item": "https://www.cloudtech.mk/sq/guides/"}, {"@type": "ListItem", "position": 3, "name": "Ngrohje që e di kur jeni në shtëpi", "item": "https://www.cloudtech.mk/sq/guides/smart-heating.html"}]}]}</script>
+<script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body class="page">
+
+<header class="nav" id="nav">
+  <div class="nav__in">
+    <a class="brand" href="../index.html"><img src="../../img/logo-ember.png" alt="" width="40" height="27"><span>CloudTech</span></a>
+    <span class="nav__mid mono">Shtëpi inteligjente + elektrikë</span>
+    <div class="nav__right">
+      <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/smart-heating.html" aria-pressed="false">EN</button><button type="button" data-lang="mk" data-href="../../mk/guides/smart-heating.html" aria-pressed="false">МК</button><button type="button" class="is-on" data-lang="sq" data-href="../../sq/guides/smart-heating.html" aria-pressed="true">SQ</button></div>
+      <a class="shop-btn" href="https://shop.cloudtech.mk">Dyqani</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links" aria-label="Main">
+    <a href="https://shop.cloudtech.mk"><small>01</small>Dyqani</a>
+    <a href="../services.html"><small>02</small>Shërbimet</a>
+    <a href="../projects.html"><small>03</small>Projektet</a>
+    <a href="../index.html#process"><small>04</small>Procesi</a>
+    <a href="../index.html#events"><small>05</small>Ngjarjet</a>
+    <a href="../index.html#certificates"><small>06</small>Certifikatat</a>
+    <a href="#contact"><small>07</small>Kontakt</a>
+  </nav>
+  <div class="menu__foot">
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" data-href="../../guides/smart-heating.html" aria-pressed="false">EN</button><button type="button" data-lang="mk" data-href="../../mk/guides/smart-heating.html" aria-pressed="false">МК</button><button type="button" class="is-on" data-lang="sq" data-href="../../sq/guides/smart-heating.html" aria-pressed="true">SQ</button></div>
+    <a href="tel:+38972227620">+389 72 227 620</a>
+    <a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="case-hero g-hero">
+  <img class="case-hero__img" src="../../img/projects/knx-villa/09.webp" srcset="../../img/projects/knx-villa/09-sm.webp 800w, ../../img/projects/knx-villa/09.webp 1800w" sizes="100vw" alt="Dy kolltuqe pranë një dritareje të lartë me perde" fetchpriority="high" decoding="async">
+  <div class="case-hero__shade"></div>
+  <div class="case-hero__copy">
+    <a class="mono case-back" href="index.html">← Të gjithë udhëzuesit</a>
+    <p class="mono case-hero__tag">Udhëzues · 3 min lexim</p>
+    <h1 class="giant g-title">Ngrohje që e di kur jeni në shtëpi</h1>
+  </div>
+</section>
+
+<article class="wrap g-in">
+  <aside class="g-side">
+    <p>Shkruar nga CloudTech<br>Partner zyrtar i KNX nr. 151377</p>
+    <p>Përditësuar <time datetime="2026-12-24">24.12.2026</time></p>
+    <p>Lexojeni në<br><a href="../../guides/smart-heating.html" hreflang="en" lang="en">English</a> <a href="../../mk/guides/smart-heating.html" hreflang="mk" lang="mk">Македонски</a></p>
+  </aside>
+  <div class="g-body">
+<div class="g-short"><p class="mono">Përgjigjja e shkurtër</p><p>Pothuajse çdo ngrohje mund të drejtohet nga telefoni, por jo në të njëjtën mënyrë. Radiatorët reagojnë shpejt, prandaj mund të ulen kur dilni. Ngrohja në dysheme dhe pompat e nxehtësisë janë të ngadalta dhe punojnë më mirë me ndryshime të vogla. Sipas Komisionit Evropian, një gradë më pak mund të kursejë rreth 7% të energjisë për ngrohje.</p></div>
+<p>Shumë shtëpi ngrohin dhoma bosh. Dhoma e ndenjes është e ngrohtë ndërsa të gjithë janë në punë, dhe dhoma e miqve është e ngrohtë sa banjoja. Ngrohja inteligjente bën një gjë të thjeshtë: temperaturën e duhur, në dhomën e duhur, në kohën e duhur.</p>
+<h2>Me çfarë ngroheni?</h2>
+<div class="g-table"><table><thead><tr><th scope="col">Keni</th><th scope="col">Si bëhet inteligjente</th><th scope="col">Si ta përdorni</th></tr></thead><tbody><tr><th scope="row">Radiatorë me valvula</th><td data-h="Si bëhet inteligjente">Një termostat inteligjent në çdo valvul</td><td data-h="Si ta përdorni">Çdo dhomë ka orarin e vet</td></tr><tr><th scope="row">Ngrohje në dysheme</th><td data-h="Si bëhet inteligjente">Një termostat në dhomë dhe motorë te tubat në kabinet</td><td data-h="Si ta përdorni">Ndryshime të vogla, të planifikuara herët</td></tr><tr><th scope="row">Pompë nxehtësie</th><td data-h="Si bëhet inteligjente">Përmes lidhjes së vet, nëse e lejon prodhuesi</td><td data-h="Si ta përdorni">Në mënyrë të njëtrajtshme, natën vetëm disa gradë më pak</td></tr><tr><th scope="row">Kondicioner</th><td data-h="Si bëhet inteligjente">Wi-Fi i vet ose një kontrollues i vogël infra të kuqe në dhomë</td><td data-h="Si ta përdorni">Ndizeni gjysmë ore para se të arrini</td></tr><tr><th scope="row">Ngrohëse elektrike</th><td data-h="Si bëhet inteligjente">Një pajisje e bërë për fuqinë e saj të plotë</td><td data-h="Si ta përdorni">Kohëmatës dhe temperaturë bashkë, dhe jo pa mbikëqyrje</td></tr></tbody></table></div>
+<h2>Çfarë bën një gradë</h2>
+<p>Komisioni Evropian thotë se një gradë më pak në shtëpi mund të kursejë rreth 7% të energjisë për ngrohje. Pra kursimi më i lehtë nuk është një shtëpi e ftohtë. Është dhoma e gjumit natën, dhoma e miqve gjatë javës, dhe gjithë shtëpia kur nuk ka njeri.</p>
+<h2>Pse pompa e nxehtësisë do qetësi</h2>
+<p>Me një kaldajë me gaz ose pelet ka kuptim ta ulni shumë ngrohjen kur dilni. Pompa e nxehtësisë punon më mirë kur punon gjatë dhe lehtë. Nëse shtëpia ftohet, ajo duhet të punojë fort për ta ngrohur përsëri. Uleni për disa gradë natën, por mos e fikni.</p>
+<p>Ngrohja në dysheme është e ngjashme. Dyshemeja e mban nxehtësinë me orë të tëra, prandaj ndryshimi i sotëm ndihet nesër.</p>
+<h2>Pesë rregulla për fillim</h2>
+<ol><li><span><strong>Nata:</strong> dhomat e gjumit më të freskëta, banjoja e ngrohtë para se të zgjoheni.</span></li><li><span><strong>Askush në shtëpi:</strong> gjithçka ulet për disa gradë.</span></li><li><span><strong>Dritare e hapur:</strong> ngrohja në atë dhomë ndalet përkohësisht. Mjafton një kontakt i vogël në dritare.</span></li><li><span><strong>Rrugës për në shtëpi:</strong> një prekje, dhe shtëpia është e ngrohtë kur arrini.</span></li><li><span><strong>Vera:</strong> së pari mbyllen grilat në anën me diell, pastaj nis kondicioneri. Më shumë për këtë te <a href="smart-blinds.html">Grila që lëvizin vetë</a>.</span></li></ol>
+<figure class="g-fig rv"><img src="../../img/guides/living-room.webp" srcset="../../img/guides/living-room-sm.webp 800w, ../../img/guides/living-room.webp 1800w" sizes="(max-width: 860px) 100vw, 860px" alt="Dhomë ndenjeje e ndritshme me drita në shina dhe një llambadar qelqi" loading="lazy" decoding="async"><figcaption>Dhomë ndenjeje e ndritshme me drita në shina dhe një llambadar qelqi</figcaption></figure>
+<h2>Para se të blini kondicioner ose pompë nxehtësie</h2>
+<p>Bëni një pyetje: a mund të drejtohet përmes rrjetit të shtëpisë, apo vetëm përmes aplikacionit dhe serverit të prodhuesit? Me një lidhje lokale rregullat tuaja punojnë edhe pa internet. Mund ta kontrollojmë modelin e saktë para se ta porositni.</p>
+<h2>Për shtëpi që shpesh janë bosh</h2>
+<p>Në dimër ngrohja nuk fiket kurrë plotësisht, që të mos ngrijnë tubat. Temperaturën e shihni nga kudo dhe merrni një mesazh nëse bie shumë. Më shumë ka te <a href="holiday-home.html">Shtëpia e pushimit ju pret e ngrohtë</a>.</p>
+  </div>
+</article>
+<section class="faq g-faq"><div class="wrap"><h2>Pyetje dhe përgjigje</h2><div class="faq__list"><details class="faq__item"><summary><span class="mono">01</span><h3>A mund ta mbaj kaldajën e vjetër?</h3><i aria-hidden="true"></i></summary><p>Shpesh po. Shumë kaldaja kanë një kontakt për termostat dhome, dhe kjo mjafton për t'i ndezur dhe fikur. Së pari e shohim modelin.</p></details><details class="faq__item"><summary><span class="mono">02</span><h3>A do të punojë pa internet?</h3><i aria-hidden="true"></i></summary><p>Oraret po, kur sistemi punon brenda shtëpisë suaj. Ndalet vetëm drejtimi nga jashtë.</p></details><details class="faq__item"><summary><span class="mono">03</span><h3>A më duhet termostat në çdo dhomë?</h3><i aria-hidden="true"></i></summary><p>Jo. Filloni me dhomat që i përdorni në orë të ndryshme: dhomën e ndenjes, dhomën e gjumit dhe banjon.</p></details><details class="faq__item"><summary><span class="mono">04</span><h3>Po një stufë me dru?</h3><i aria-hidden="true"></i></summary><p>Një stufë me dru nuk mund të ndizet nga telefoni. Por pjesa tjetër e ngrohjes mund ta shohë që dhoma është tashmë e ngrohtë dhe të mbetet e fikur.</p></details><details class="faq__item"><summary><span class="mono">05</span><h3>A mund t&#x27;i drejtojë një aplikacion edhe ngrohjen, edhe kondicionerin?</h3><i aria-hidden="true"></i></summary><p>Po. Me Home Assistant ose KNX të dyja janë në të njëjtin ekran, prandaj nuk punojnë kurrë kundër njëra-tjetrës.</p></details></div></div></section>
+
+<a class="next-case" href="smart-home-cost.html">
+  <span class="wrap next-case__in">
+    <span class="mono">Udhëzuesi tjetër</span>
+    <b class="giant g-next">Sa kushton një shtëpi inteligjente?</b>
+    <span class="next-case__go" aria-hidden="true">→</span>
+  </span>
+</a>
+
+<section class="contact" id="contact">
+  <div class="wrap contact__in">
+    <p class="mono rv">( Keni një projekt në mendje? )</p>
+    <h2 class="rv">Po ndërtoni apo rinovoni?<br>Flisni me ne para betonit.</h2>
+    <div class="contact__row rv">
+      <p>Konsultë falas, pa detyrim. Zakonisht përgjigjemi të njëjtën ditë.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://wa.me/38972227620?text=P%C3%ABrsh%C3%ABndetje%20CloudTech%2C%20jam%20i%20interesuar%20p%C3%ABr%20nj%C3%AB%20projekt%20sht%C3%ABpie%20inteligjente.">Na shkruani në WhatsApp <span aria-hidden="true">↗</span></a>
+        <a class="contact__phone" href="tel:+38972227620">+389 72 227 620</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div><b>Kontakt</b><a href="tel:+38972227620">+389 72 227 620</a><a href="mailto:info@cloudtech.mk">info@cloudtech.mk</a></div>
+    <div><b>Na vizitoni</b><a href="https://maps.app.goo.gl/JRSAVci78QzfxXD38">Na gjeni në hartë</a><span class="foot__fact">Partizanska, 6330 Strugë</span><span class="foot__fact">Hën–Pre 8:30–17:00</span><span class="foot__fact">Sht 8:00–13:00</span><a href="../../sq/guides/index.html">Udhëzues</a></div>
+    <div><b>Na ndiqni</b><a href="https://www.instagram.com/cloudtech_mk/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61572853431535">Facebook</a><a href="https://www.linkedin.com/company/144804965">LinkedIn</a></div>
+    <div class="mono foot__meta"><span>© 2026 CloudTech</span><span>Partner zyrtar i KNX nr. 151377</span><span>Shtëpi inteligjente dhe elektrikë në Strugë, Ohër dhe Shkup</span><span>CloudTech është markë e Foli Elektrik</span></div>
+  </div>
+  <div class="foot__word" aria-hidden="true">CLOUDTECH</div>
+</footer>
+
+<script src="../../guides.js"></script>
+<script src="../../pages.js"></script>
+</body>
+</html>

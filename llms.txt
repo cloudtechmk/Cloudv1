@@ -22,3 +22,6 @@ Open: Monday to Friday 8:30 to 17:00, Saturday 8:00 to 13:00
 - [Smart apartment without breaking walls](https://www.cloudtech.mk/guides/smart-apartment.html): Lights, blinds, heating and the water heater in a finished home.
 - [New electrical installation: what to check](https://www.cloudtech.mk/guides/new-electrical-installation.html): Circuits, sockets, the panel and what to ask your electrician.
 - [Smart holiday home: heat and control from afar](https://www.cloudtech.mk/guides/holiday-home.html): Heating, water and power in a house you visit a few times a year.
+- [How to see and lower your electricity bill at home](https://www.cloudtech.mk/guides/electricity-bill.html): What uses the most, when the cheap hours are, and what is worth moving.
+- [Smart blinds and shutters: from the wall and the phone](https://www.cloudtech.mk/guides/smart-blinds.html): Wall switch, phone and timer for the blinds you already have.
+- [Heating and air conditioning from your phone](https://www.cloudtech.mk/guides/smart-heating.html): Radiators, underfloor heating, heat pump or air conditioner, each in its own way.

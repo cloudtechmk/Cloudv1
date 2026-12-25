@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.cloudtech.mk/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/services.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/projects.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/project-knx-villa.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/project-magna-meters.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/project-modern-home.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/project-outdoor-led.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/project-uni-metal.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/guides/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/services.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/projects.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-knx-villa.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-magna-meters.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-modern-home.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-outdoor-led.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-uni-metal.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/guides/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.cloudtech.mk/guides/knx-or-home-assistant.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/guides/plan-before-renovating.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/guides/knx-in-a-villa.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/guides/smart-lighting.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/mk/guides/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/mk/guides/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.cloudtech.mk/mk/guides/knx-or-home-assistant.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/mk/guides/plan-before-renovating.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/mk/guides/knx-in-a-villa.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/mk/guides/smart-lighting.html</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://www.cloudtech.mk/sq/guides/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/sq/guides/</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://www.cloudtech.mk/sq/guides/knx-or-home-assistant.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/sq/guides/plan-before-renovating.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/sq/guides/knx-in-a-villa.html</loc><lastmod>2026-12-23</lastmod></url>
@@ -51,4 +51,16 @@
   <url><loc>https://www.cloudtech.mk/sq/guides/smart-apartment.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/sq/guides/new-electrical-installation.html</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://www.cloudtech.mk/sq/guides/holiday-home.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/project-villa-4f.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/mk/project-villa-4f.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/sq/project-villa-4f.html</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/guides/electricity-bill.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/guides/smart-blinds.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/guides/smart-heating.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/mk/guides/electricity-bill.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/mk/guides/smart-blinds.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/mk/guides/smart-heating.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/sq/guides/electricity-bill.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/sq/guides/smart-blinds.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://www.cloudtech.mk/sq/guides/smart-heating.html</loc><lastmod>2026-12-24</lastmod></url>
 </urlset>

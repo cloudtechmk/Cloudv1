@@ -44,6 +44,19 @@
     });
   } else items.forEach(show);
 
+  /* films load and play only while they are on screen */
+  var films = [].slice.call(document.querySelectorAll('video[data-play]'));
+  if (reduce || !('IntersectionObserver' in window)) films.forEach(function (v) { v.controls = true; });
+  else {
+    var fo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) { e.target.pause(); return; }
+        var p = e.target.play(); if (p && p.catch) p.catch(function () { e.target.controls = true; });
+      });
+    }, { rootMargin: '150px 0px' });
+    films.forEach(function (v) { fo.observe(v); });
+  }
+
   /* lightbox */
   var lb = document.getElementById('lb');
   if (lb) {

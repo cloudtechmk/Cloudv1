@@ -19,9 +19,9 @@
 <link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/">
 <link rel="icon" href="../img/logo-ember.png">
 <link rel="apple-touch-icon" href="../img/logo-ember.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald-cyrillic-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/inter-cyrillic-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css">
 <link rel="preload" as="image" href="../img/home-night-v2.webp" media="(min-width: 641px)">
 <link rel="preload" as="image" href="../img/home-night-v2-m.webp" media="(max-width: 640px)">
 <link rel="stylesheet" href="../style.css">
@@ -47,7 +47,7 @@
     <div class="nav__right">
       <div class="lang" role="group" aria-label="Јазик"><button type="button" data-lang="en" data-href="../" aria-pressed="false">EN</button><button type="button" class="is-on" data-lang="mk" data-href="../mk/" aria-pressed="true">МК</button><button type="button" data-lang="sq" data-href="../sq/" aria-pressed="false">SQ</button></div>
       <a class="shop-btn" href="https://shop.cloudtech.mk">Продавница</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Мени</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Мени" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Мени</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
 </header>
@@ -77,7 +77,7 @@
   <div class="hero__bg" aria-hidden="true">
     <picture class="hero__img hero__img--night"><source media="(max-width: 640px)" srcset="../img/home-night-v2-m.webp"><img src="../img/home-night-v2.webp" alt=""></picture>
     <picture class="hero__img hero__img--lit"><source media="(max-width: 640px)" srcset="../img/home-lit-v2-m.webp"><img src="../img/home-lit-v2.webp" alt=""></picture>
-    <video class="hero__video" muted playsinline preload="auto" data-src="../video/hero-lights-on.mp4" data-src-m="../video/hero-lights-on-m.mp4"></video>
+    <video class="hero__video" muted playsinline preload="none" data-src="../video/hero-lights-on.mp4" data-src-m="../video/hero-lights-on-m.mp4"></video>
     <div class="hero__glow"></div>
     <div class="hero__shade"></div>
   </div>
@@ -92,7 +92,7 @@
     </div>
   </div>
 
-  <a class="badge rv" id="badge" href="#certificates" aria-label="Официјален KNX партнер, број 151377. Погледнете ги нашите сертификати.">
+  <a class="badge rv" id="badge" href="#certificates" aria-label="Официјален KNX партнер бр. 151377. Погледнете ги сертификатите.">
     <span class="badge__card">
       <span class="badge__plate"><img src="../img/knx-partner.png" alt="Лого на KNX партнер" width="600" height="362"></span>
       <span class="badge__text"><small>Официјален</small><b>KNX партнер</b><em>Бр. 151377</em></span>
@@ -153,9 +153,9 @@
     <h2 class="rv">Што правиме <a class="head-link mono" href="services.html">Сите услуги ↗</a></h2>
     <div class="slider-nav"><button type="button" id="svPrev" aria-label="Претходно">←</button><button type="button" id="svNext" aria-label="Следно">→</button></div>
   </div>
-  <div class="cards" id="svTrack">
+  <div class="cards" id="svTrack" tabindex="0">
     <article class="card card--img">
-      <img src="../img/card-lighting.webp" alt="Линеарно LED осветлување на ребреста фасада ноќе" loading="lazy">
+      <img src="../img/card-lighting.webp" alt="Дрвени полици со светлосна линија на секое ниво" loading="lazy">
       <div><span class="mono">01</span><h3>Осветлување</h3><p>Сцени и затемнување во секоја просторија, од прекинувач, телефон или со глас.</p></div>
     </article>
     <article class="card card--img">
@@ -167,7 +167,7 @@
       <div><span class="mono">03</span><h3>Електрични и KNX табли</h3><p>Уредни, документирани табли и инсталации, планирани со вашиот архитект пред бетонирањето и направени да траат со децении.</p></div>
     </article>
     <article class="card card--img">
-      <img src="../img/card-energy.webp" alt="Главна разводна табла со прекинувач и броила" loading="lazy">
+      <img src="../img/card-energy.webp" alt="Електрична табла со автоматски прекинувачи и уредни сини кабли" loading="lazy">
       <div><span class="mono">04</span><h3>Енергија</h3><p>Соларна енергија, батерии и потрошувачка што навистина ги гледате и контролирате.</p></div>
     </article>
     <article class="card card--img">
@@ -210,7 +210,7 @@
     <h2 class="rv" data-i18n-html="ev_h2">Обучени таму каде што <i>се прават системите.</i></h2>
     <div class="slider-nav"><button type="button" id="evPrev" aria-label="Претходно">←</button><button type="button" id="evNext" aria-label="Следно">→</button></div>
   </div>
-  <div class="ev-track" id="evTrack">
+  <div class="ev-track" id="evTrack" tabindex="0">
     <article class="ev"><img src="../img/ev-eti-1-sm.webp" alt="ETI семинар за осигурувачи, заштитни уреди и пренапонска заштита во Струга" loading="lazy"><div><small class="mono">Струга · ноем. 2026</small><h3>ETI семинар за заштита</h3></div></article>
     <article class="ev"><img src="../img/ev-eti-2-sm.webp" alt="Разводни табли ETI Solid GSX" loading="lazy"><div><small class="mono">Струга · ноем. 2026</small><h3>ETI Solid GSX табли</h3></div></article>
     <article class="ev"><img src="../img/ev-vimar-1-sm.webp" alt="CloudTech во седиштето на Vimar, Италија" loading="lazy"><div><small class="mono">Италија · окт. 2026</small><h3>KNX обука во Vimar</h3></div></article>

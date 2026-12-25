@@ -19,15 +19,15 @@
 <link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/project-knx-villa.html">
 <link rel="icon" href="../img/logo-ember.png">
 <link rel="apple-touch-icon" href="../img/logo-ember.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="../fonts/oswald-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="../fonts.css">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../pages.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Vilë e mençur KNX", "description": "Një vilë ku çdo dritë, grilë, termostat dhe kamerë punon në një sistem të vetëm KNX.", "url": "https://www.cloudtech.mk/sq/project-knx-villa.html", "image": "https://www.cloudtech.mk/img/projects/knx-villa/01.webp", "creator": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "@id": "https://www.cloudtech.mk/#business"}, "locationCreated": {"@type": "Place", "name": "Maqedonia e Veriut"}, "inLanguage": "sq"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/sq/"}, {"@type": "ListItem", "position": 2, "name": "Projekte", "item": "https://www.cloudtech.mk/sq/projects.html"}, {"@type": "ListItem", "position": 3, "name": "Vilë e mençur KNX", "item": "https://www.cloudtech.mk/sq/project-knx-villa.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Vilë e mençur KNX", "description": "Një vilë ku çdo dritë, grilë dhe termostat punon në një sistem të vetëm KNX.", "url": "https://www.cloudtech.mk/sq/project-knx-villa.html", "image": "https://www.cloudtech.mk/img/projects/knx-villa/01.webp", "creator": {"@type": "Organization", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "@id": "https://www.cloudtech.mk/#business"}, "locationCreated": {"@type": "Place", "name": "Maqedonia e Veriut"}, "inLanguage": "sq"}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/sq/"}, {"@type": "ListItem", "position": 2, "name": "Projekte", "item": "https://www.cloudtech.mk/sq/projects.html"}, {"@type": "ListItem", "position": 3, "name": "Vilë e mençur KNX", "item": "https://www.cloudtech.mk/sq/project-knx-villa.html"}]}</script>
 </head>
 <body class="page">
 
@@ -38,7 +38,7 @@
     <div class="nav__right">
       <div class="lang" role="group" aria-label="Gjuha"><button type="button" data-lang="en" data-href="../project-knx-villa.html" aria-pressed="false">EN</button><button type="button" data-lang="mk" data-href="../mk/project-knx-villa.html" aria-pressed="false">МК</button><button type="button" class="is-on" data-lang="sq" data-href="../sq/project-knx-villa.html" aria-pressed="true">SQ</button></div>
       <a class="shop-btn" href="https://shop.cloudtech.mk">Dyqani</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
 </header>
@@ -78,12 +78,27 @@
       <div><dt class="mono">Vendndodhja</dt><dd>Maqedonia e Veriut</dd></div>
       <div><dt class="mono">Viti</dt><dd>2026</dd></div>
       <div><dt class="mono">Shërbimi</dt><dd>Shtëpi e mençur · KNX</dd></div>
-      <div><dt class="mono">Sistemet</dt><dd class="chips"><span>KNX</span><span>Ndriçimi</span><span>Hijëzimi</span><span>Klima</span><span>Siguria</span></dd></div>
+      <div><dt class="mono">Sistemet</dt><dd class="chips"><span>KNX</span><span>Ndriçimi</span><span>Hijëzimi</span><span>Klima</span></dd></div>
     </dl>
     <div class="case-story">
-      <p class="case-story__lead rv">Një vilë ku çdo dritë, grilë, termostat dhe kamerë punon në një sistem të vetëm KNX.</p>
+      <p class="case-story__lead rv">Një vilë ku çdo dritë, grilë dhe termostat punon në një sistem të vetëm KNX.</p>
       <p class="rv">Sistemin e planifikuam me pronarët para se të mbylleshin muret, e lidhëm çdo dhomë me një panel qendror KNX dhe i programuam vetë skenat. Sot e gjithë shtëpia drejtohet nga tastierat në mur, aplikacioni ose me një prekje te dera.</p>
     </div>
+  </div>
+</section>
+
+<section class="walk">
+  <div class="wrap">
+    <h2 class="rv">Nga kopshti deri te kinemaja në shtëpi</h2>
+    <div class="walk__grid">
+      <div class="walk__item rv"><h3>Një sistem</h3><p>Vila është në Strugë. Ndriçimi, grilat dhe klima punojnë në një sistem KNX, dhe dhomat janë të lidhura me një panel qendror. Në mure ka vetëm disa tastiera të vogla.</p></div>
+      <div class="walk__item rv"><h3>Kopshti dhe hyrja</h3><p>Drita të ulëta qëndrojnë përgjatë shtegut, llamba të rrumbullakëta janë mes gurëve dhe drita bie mbi fasadën e bardhë. Spote të vogla ndriçojnë tarracën dhe derën e hyrjes.</p></div>
+      <div class="walk__item rv"><h3>Dhoma e ndenjes dhe e ngrënies</h3><p>Vijat e holla të dritës në tavan bëjnë punën e përditshme. Llambat e varura mbi kolltukët dhe mbi tavolinën e gjatë janë aty për t’u parë.</p></div>
+      <div class="walk__item rv"><h3>Kinemaja në shtëpi</h3><p>Drita e ngrohtë del nga hapësirat mes paneleve të drurit. Shihni shkëlqimin, jo llambën.</p></div>
+      <div class="walk__item rv"><h3>Grilat</h3><p>Grilat janë në të njëjtin sistem me dritat, prandaj një skenë mund t’i rregullojë të dyja.</p></div>
+      <div class="walk__item rv"><h3>Banjoja</h3><p>Llamba të varura në të dyja anët e pasqyrës e ndriçojnë fytyrën njëtrajtësisht, dhe poshtë saj ndriçon një vijë e butë.</p></div>
+    </div>
+    <a class="btn rv" href="guides/knx-in-a-villa.html">Shihni si punon KNX në këtë vilë</a>
   </div>
 </section>
 

@@ -76,7 +76,6 @@
 
   var fail = function () { ready = false; body.classList.remove('has-video'); if (v.parentNode) v.remove(); kick(); };
   var mobile = window.matchMedia('(max-width: 640px)').matches;
-  v.src = v.getAttribute(mobile ? 'data-src-m' : 'data-src');
   v.addEventListener('error', fail);
   v.addEventListener('loadeddata', function () {
     DUR = v.duration || DUR;
@@ -89,5 +88,7 @@
     };
     if (p && p.then) p.then(go).catch(go); else go();
   }, { once: true });
-  v.load();
+  /* the film starts to load after the page itself, so the first view is fast */
+  var start = function () { v.preload = 'auto'; v.src = v.getAttribute(mobile ? 'data-src-m' : 'data-src'); v.load(); };
+  if (document.readyState === 'complete') start(); else window.addEventListener('load', start, { once: true });
 })();

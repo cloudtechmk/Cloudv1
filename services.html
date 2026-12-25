@@ -19,15 +19,15 @@
 <link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/services.html">
 <link rel="icon" href="img/logo-ember.png">
 <link rel="apple-touch-icon" href="img/logo-ember.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/oswald-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="pages.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "CloudTech", "url": "https://www.cloudtech.mk/", "telephone": "+38972227620", "email": "info@cloudtech.mk", "image": "https://www.cloudtech.mk/img/home-lit.webp", "areaServed": ["North Macedonia", "Albania", "Kosovo"], "knowsAbout": ["KNX", "Home Assistant", "Smart home", "Shelly", "Vimar"], "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Smart home systems", "description": "Every light, blind, thermostat and sensor in one system you control from the wall, your phone or your voice."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lighting", "description": "Scenes and dimming in every room and on the facade, tuned to the materials and the time of day."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Home Assistant & integrations", "description": "One app for everything, running locally in your home. We connect devices from different makers and program the automations."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Security", "description": "Cameras, alarm and access control, inside the same system as the rest of the house."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Electrical & KNX panels", "description": "Clean, documented panels and wiring, planned before the concrete and built to last decades."}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Energy", "description": "Solar, storage and consumption you can actually see and control."}}]}, "@id": "https://www.cloudtech.mk/#business", "address": {"@type": "PostalAddress", "streetAddress": "Partizanska", "postalCode": "6330", "addressLocality": "Struga", "addressCountry": "MK"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "08:00", "closes": "13:00"}], "sameAs": ["https://www.instagram.com/cloudtech_mk/", "https://www.facebook.com/profile.php?id=61572853431535", "https://maps.app.goo.gl/JRSAVci78QzfxXD38", "https://www.linkedin.com/company/144804965"], "contactPoint": {"@type": "ContactPoint", "telephone": "+38972227620", "email": "info@cloudtech.mk", "contactType": "customer service", "availableLanguage": ["mk", "sq", "en"]}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.cloudtech.mk/services.html"}]}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.cloudtech.mk/services.html"}]}</script>
 </head>
 <body class="page">
 
@@ -38,7 +38,7 @@
     <div class="nav__right">
       <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="services.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="mk/services.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="sq/services.html" aria-pressed="false">SQ</button></div>
       <a class="shop-btn" href="https://shop.cloudtech.mk">Shop</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
 </header>

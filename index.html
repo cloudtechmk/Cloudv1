@@ -19,9 +19,9 @@
 <link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/">
 <link rel="icon" href="img/logo-ember.png">
 <link rel="apple-touch-icon" href="img/logo-ember.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/oswald-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="preload" as="image" href="img/home-night-v2.webp" media="(min-width: 641px)">
 <link rel="preload" as="image" href="img/home-night-v2-m.webp" media="(max-width: 640px)">
 <link rel="stylesheet" href="style.css">
@@ -47,7 +47,7 @@
     <div class="nav__right">
       <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="./" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="mk/" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="sq/" aria-pressed="false">SQ</button></div>
       <a class="shop-btn" href="https://shop.cloudtech.mk">Shop</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
 </header>
@@ -77,7 +77,7 @@
   <div class="hero__bg" aria-hidden="true">
     <picture class="hero__img hero__img--night"><source media="(max-width: 640px)" srcset="img/home-night-v2-m.webp"><img src="img/home-night-v2.webp" alt=""></picture>
     <picture class="hero__img hero__img--lit"><source media="(max-width: 640px)" srcset="img/home-lit-v2-m.webp"><img src="img/home-lit-v2.webp" alt=""></picture>
-    <video class="hero__video" muted playsinline preload="auto" data-src="video/hero-lights-on.mp4" data-src-m="video/hero-lights-on-m.mp4"></video>
+    <video class="hero__video" muted playsinline preload="none" data-src="video/hero-lights-on.mp4" data-src-m="video/hero-lights-on-m.mp4"></video>
     <div class="hero__glow"></div>
     <div class="hero__shade"></div>
   </div>
@@ -92,7 +92,7 @@
     </div>
   </div>
 
-  <a class="badge rv" id="badge" href="#certificates" aria-label="Official KNX Partner, Partner number 151377. See our certificates.">
+  <a class="badge rv" id="badge" href="#certificates" aria-label="Official KNX Partner No. 151377. See our certificates.">
     <span class="badge__card">
       <span class="badge__plate"><img src="img/knx-partner.png" alt="KNX Partner logo" width="600" height="362"></span>
       <span class="badge__text"><small>Official</small><b>KNX Partner</b><em>No. 151377</em></span>
@@ -153,9 +153,9 @@
     <h2 class="rv">What we do <a class="head-link mono" href="services.html">All services ↗</a></h2>
     <div class="slider-nav"><button type="button" id="svPrev" aria-label="Previous">←</button><button type="button" id="svNext" aria-label="Next">→</button></div>
   </div>
-  <div class="cards" id="svTrack">
+  <div class="cards" id="svTrack" tabindex="0">
     <article class="card card--img">
-      <img src="img/card-lighting.webp" alt="Linear LED lighting washing a ribbed facade at night" loading="lazy">
+      <img src="img/card-lighting.webp" alt="Wood shelves with a light line on every level" loading="lazy">
       <div><span class="mono">01</span><h3>Lighting</h3><p>Scenes and dimming in every room, from keypad, phone or voice.</p></div>
     </article>
     <article class="card card--img">
@@ -167,7 +167,7 @@
       <div><span class="mono">03</span><h3>Electrical &amp; KNX panels</h3><p>Clean, documented panels and wiring, planned with your architect before the concrete and built to last decades.</p></div>
     </article>
     <article class="card card--img">
-      <img src="img/card-energy.webp" alt="Main distribution panel with breaker and energy meters" loading="lazy">
+      <img src="img/card-energy.webp" alt="Electrical panel with breakers and ordered blue wiring" loading="lazy">
       <div><span class="mono">04</span><h3>Energy</h3><p>Solar, storage and consumption you can actually see and control.</p></div>
     </article>
     <article class="card card--img">
@@ -210,7 +210,7 @@
     <h2 class="rv" data-i18n-html="ev_h2">Trained where the systems <i>are made.</i></h2>
     <div class="slider-nav"><button type="button" id="evPrev" aria-label="Previous">←</button><button type="button" id="evNext" aria-label="Next">→</button></div>
   </div>
-  <div class="ev-track" id="evTrack">
+  <div class="ev-track" id="evTrack" tabindex="0">
     <article class="ev"><img src="img/ev-eti-1-sm.webp" alt="ETI seminar on breakers, RCDs and surge protection in Struga" loading="lazy"><div><small class="mono">Struga · Nov 2026</small><h3>ETI protection seminar</h3></div></article>
     <article class="ev"><img src="img/ev-eti-2-sm.webp" alt="ETI Solid GSX distribution boards" loading="lazy"><div><small class="mono">Struga · Nov 2026</small><h3>ETI Solid GSX boards</h3></div></article>
     <article class="ev"><img src="img/ev-vimar-1-sm.webp" alt="CloudTech at Vimar headquarters, Italy" loading="lazy"><div><small class="mono">Italy · Oct 2026</small><h3>KNX training at Vimar</h3></div></article>

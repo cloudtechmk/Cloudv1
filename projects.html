@@ -19,15 +19,15 @@
 <link rel="alternate" hreflang="x-default" href="https://www.cloudtech.mk/projects.html">
 <link rel="icon" href="img/logo-ember.png">
 <link rel="apple-touch-icon" href="img/logo-ember.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/oswald-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="pages.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "CloudTech projects", "url": "https://www.cloudtech.mk/projects.html", "hasPart": [{"@type": "CreativeWork", "name": "Smart KNX villa", "url": "https://www.cloudtech.mk/project-knx-villa.html"}, {"@type": "CreativeWork", "name": "Outdoor LED lighting", "url": "https://www.cloudtech.mk/project-outdoor-led.html"}, {"@type": "CreativeWork", "name": "Magna power meters", "url": "https://www.cloudtech.mk/project-magna-meters.html"}, {"@type": "CreativeWork", "name": "Uni Metal industrial hall", "url": "https://www.cloudtech.mk/project-uni-metal.html"}, {"@type": "CreativeWork", "name": "Modern Home", "url": "https://www.cloudtech.mk/project-modern-home.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.cloudtech.mk/projects.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "CloudTech projects", "url": "https://www.cloudtech.mk/projects.html", "hasPart": [{"@type": "CreativeWork", "name": "Smart KNX villa", "url": "https://www.cloudtech.mk/project-knx-villa.html"}, {"@type": "CreativeWork", "name": "Outdoor LED lighting", "url": "https://www.cloudtech.mk/project-outdoor-led.html"}, {"@type": "CreativeWork", "name": "Magna power meters", "url": "https://www.cloudtech.mk/project-magna-meters.html"}, {"@type": "CreativeWork", "name": "Metal production hall", "url": "https://www.cloudtech.mk/project-uni-metal.html"}, {"@type": "CreativeWork", "name": "Modern Home", "url": "https://www.cloudtech.mk/project-modern-home.html"}]}</script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CloudTech", "item": "https://www.cloudtech.mk/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://www.cloudtech.mk/projects.html"}]}</script>
 </head>
 <body class="page">
 
@@ -38,7 +38,7 @@
     <div class="nav__right">
       <div class="lang" role="group" aria-label="Language"><button type="button" class="is-on" data-lang="en" data-href="projects.html" aria-pressed="true">EN</button><button type="button" data-lang="mk" data-href="mk/projects.html" aria-pressed="false">МК</button><button type="button" data-lang="sq" data-href="sq/projects.html" aria-pressed="false">SQ</button></div>
       <a class="shop-btn" href="https://shop.cloudtech.mk">Shop</a>
-      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="menu-btn__label">Menu</span><span class="menu-btn__icon" aria-hidden="true"><i></i><i></i></span></button>
     </div>
   </div>
 </header>
@@ -81,6 +81,7 @@
         <div class="meter__bar"><span style="--p:12%"></span></div>
       </div>
       <ol class="stages rv"><li class="is-done"><span class="mono">01</span>Planning</li><li class="is-now"><span class="mono">02</span>Wiring before concrete</li><li class=""><span class="mono">03</span>Installation</li><li class=""><span class="mono">04</span>Programming</li><li class=""><span class="mono">05</span>Handover</li></ol>
+      <a class="btn rv" href="project-villa-4f.html">See this project</a>
       <a class="btn rv" href="https://www.instagram.com/cloudtech_mk/">Follow on Instagram <span aria-hidden="true">↗</span></a>
     </div>
     <div class="live__visual rv">
@@ -91,7 +92,7 @@
 
 <section class="film" aria-label="Vimar KNX film">
   <div class="wrap film__in">
-    <div class="film__phone rv"><video src="img/projects/vimar-knx/film.mp4" poster="img/projects/vimar-knx/film-poster.webp" muted loop playsinline autoplay preload="metadata"></video></div>
+    <div class="film__phone rv"><video src="img/projects/vimar-knx/film.mp4" poster="img/projects/vimar-knx/film-poster.webp" muted loop playsinline preload="none" data-play></video></div>
     <div class="film__copy">
       <p class="mono film__tag rv">( On site <i></i> Vimar · KNX )</p>
       <h2 class="rv">Vimar KNX, programmed by us.</h2>
@@ -108,7 +109,7 @@
       <span class="ptile__img"><img src="img/projects/knx-villa/01.webp" srcset="img/projects/knx-villa/01-sm.webp 800w, img/projects/knx-villa/01.webp 1800w" sizes="(max-width: 760px) 100vw, 60vw" alt="Smart KNX villa" loading="lazy" decoding="async"></span>
       <span class="ptile__meta mono"><span>01</span><span>Smart home · KNX</span><span>North Macedonia</span></span>
       <b class="ptile__title">Smart KNX villa</b>
-      <span class="ptile__lead">A villa where every light, blind, thermostat and camera runs on one KNX system.</span>
+      <span class="ptile__lead">A villa where every light, blind and thermostat runs on one KNX system.</span>
       <span class="ptile__go" aria-hidden="true">↗</span>
     </a>
     <a class="ptile rv" href="project-outdoor-led.html">
@@ -126,9 +127,9 @@
       <span class="ptile__go" aria-hidden="true">↗</span>
     </a>
     <a class="ptile rv ptile--wide" href="project-uni-metal.html">
-      <span class="ptile__img"><img src="img/projects/uni-metal/01.webp" srcset="img/projects/uni-metal/01-sm.webp 800w, img/projects/uni-metal/01.webp 1800w" sizes="(max-width: 760px) 100vw, 90vw" alt="Industrial LED lighting under the steel roof of the Uni Metal hall" loading="lazy" decoding="async"></span>
+      <span class="ptile__img"><img src="img/projects/uni-metal/01.webp" srcset="img/projects/uni-metal/01-sm.webp 800w, img/projects/uni-metal/01.webp 1800w" sizes="(max-width: 760px) 100vw, 90vw" alt="Industrial LED lighting under the steel roof of the production hall" loading="lazy" decoding="async"></span>
       <span class="ptile__meta mono"><span>04</span><span>Industrial · In progress</span><span>Labunista</span></span>
-      <b class="ptile__title">Uni Metal industrial hall</b>
+      <b class="ptile__title">Metal production hall</b>
       <span class="ptile__lead">Industrial lighting, power sockets and IP65 outdoor lighting for a metal cutting and mounting company in Labunista.</span>
       <span class="ptile__go" aria-hidden="true">↗</span>
     </a>
