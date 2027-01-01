@@ -165,8 +165,10 @@
   /* Guides link in the footer */
   D.mk["Guides"] = "Водичи"; D.sq["Guides"] = "Udhëzues";
   /* footer links: about, Struga, Skopje */
-  Object.assign(D.mk,{"Smart home in Struga": "Паметен дом во Струга", "Smart home in Skopje": "Паметен дом во Скопје"});
-  Object.assign(D.sq,{"Smart home in Struga": "Shtëpi inteligjente në Strugë", "Smart home in Skopje": "Shtëpi inteligjente në Shkup"});
+  Object.assign(D.mk,{"About CloudTech": "За CloudTech", "Smart home in Struga": "Паметен дом во Струга", "Smart home in Skopje": "Паметен дом во Скопје"});
+  Object.assign(D.sq,{"About CloudTech": "Rreth CloudTech", "Smart home in Struga": "Shtëpi inteligjente në Strugë", "Smart home in Skopje": "Shtëpi inteligjente në Shkup"});
+  /* footer link for owners abroad */
+  D.mk["Living abroad?"] = "Живеете во странство?"; D.sq["Living abroad?"] = "Jetoni jashtë vendit?";
   var lang = 'en', orig = new WeakMap(), origHtml = new WeakMap();
   function tr(s) { return (lang !== 'en' && D[lang][s]) || s; }
   function walk(root) {
@@ -187,6 +189,7 @@
       el.innerHTML = lang === 'en' ? origHtml.get(el) : (HTML[lang][el.dataset.i18nHtml] || origHtml.get(el));
     });
     walk(document.body);
+    document.querySelectorAll('[data-abroad]').forEach(function (a) { a.setAttribute('href', (lang === 'en' ? '' : lang + '/') + 'owners-abroad.html'); });
     document.querySelectorAll('[data-local]').forEach(function (a) { a.setAttribute('href', (lang === 'en' ? '' : lang + '/') + a.dataset.local); });
     document.querySelectorAll('[data-guides]').forEach(function (a) { a.setAttribute('href', (lang === 'en' ? '' : lang + '/') + 'guides/index.html'); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.classList.toggle('is-on', b.dataset.lang === lang); b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false'); });

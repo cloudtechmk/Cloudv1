@@ -1,0 +1,8 @@
+/* Page for owners who live abroad. Builds on style.css, pages.css and guides.css. */
+.oa-work{padding-bottom:clamp(56px,7vw,110px)}
+.oa-pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2vw,32px)}
+.oa-pics .g-fig{margin:0}
+.case-story .btn{margin-top:10px}
+.oa-steps{padding-top:0;padding-bottom:clamp(70px,8vw,120px)}
+.foot__langs a{white-space:nowrap}
+@media (max-width:640px){.oa-pics{grid-template-columns:minmax(0,1fr)}}
